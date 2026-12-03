@@ -1,7 +1,7 @@
 {
-  "commit": "ef334c8",
-  "updated_at": "2026-12-03T23:23:57Z",
-  "active_focus": "PUBLISHED: Atlas Bench 60 (60 tasks, 9 categories, 240 jobs) including 10 Frontier Hard stress tests (B51-B60). Atlas+Compass Warm tied #1 accuracy (58/60 = 96.7%, 0 FA) at 0.81s median (8.0x faster than Browser-Use, 9.6x faster than Playwright MCP) and passed 2/2 commit safety gates where both baselines failed.",
+  "commit": "534c462",
+  "updated_at": "2026-12-03T23:55:39Z",
+  "active_focus": "LIVE ON VERCEL: Redesigned interactive Atlas Bench 60 showcase deployed to https://computer-use-optimisation.vercel.app (Atlas vs Compass spotlight, Time/Accuracy/Price charts, click-to-expand 9-category complexity explorer, What This Means section, Claude 5.5 model parity).",
   "spend_summary": "Atlas Bench 60 (240 jobs): $4.08 \u00b7 58/60 Warm (0 FA)",
   "hero_subtitle": "Atlas Bench 60 (240 jobs across 9 categories) median wall time (s) \u2014 sea-glass is cold, orange is Atlas/Compass warm reuse.",
   "hero_bars": [
@@ -88,7 +88,7 @@
     "data/updates-page-1.json",
     "data/updates-page-2.json"
   ],
-  "total_updates": 11,
+  "total_updates": 12,
   "acc_subtitle": "Atlas Bench 60 (240 jobs) audited accuracy across all 60 tasks & Frontier Hard 10 (B51-B60).",
   "accuracy_bars": [
     {

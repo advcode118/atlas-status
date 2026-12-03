@@ -1,6 +1,30 @@
 [
   {
     "category": "milestone",
+    "commit": "534c462",
+    "title": "Deployed interactive Atlas Bench 60 showcase to Vercel (computer-use-optimisation.vercel.app)",
+    "summary": "Built and shipped the redesigned Atlas & Compass showcase on Next.js + Vercel featuring the 240-job Atlas Bench 60 dataset: Atlas vs Compass product split, interactive Time/Accuracy/Price comparison with cached-plan cost transparency (0.36s/$0 on cached Compass plans), click-to-expand 9-category complexity cards with pop-up latency graphs & task drilldowns, 'What Does This Mean?' section (OpenClaw/Claude MCP, self-healing crawlers, enterprise ops), and Claude 5.5 model parity. Verified with tsc, next build, and desktop/mobile Playwright visual review (0 errors, 0 mobile overflow).",
+    "metrics": [
+      {
+        "label": "Vercel",
+        "value": "READY (HTTP 200)",
+        "tone": "ok"
+      },
+      {
+        "label": "Build",
+        "value": "tsc + next build clean",
+        "tone": "ok"
+      },
+      {
+        "label": "Visual QA",
+        "value": "0 errors \u00b7 0 overflow",
+        "tone": "ok"
+      }
+    ],
+    "timestamp": "2026-12-03T23:55:39Z"
+  },
+  {
+    "category": "milestone",
     "commit": "ef334c8",
     "title": "Extended to Atlas Bench 60 (+10 Frontier Hard stress tests, 240 jobs): 96.7% Warm (0 FA) at 0.81s median",
     "summary": "Added 10 Frontier Hard tasks (B51-B60) without re-running B01-B50: 5-page price max, delayed JS SPA, 5s async DOM loading, SauceDemo add-3-remove-middle cart mutation, 480KB 2023 SQLite release count, 3-hop PyDocs->IANA->RFC9110 chain, 4-date math, login+cross-site arithmetic, lookup->commit safety gate, and 3-site ordering. Every arm dropped below 100% on Frontier Hard (80-90%). Across all 60 tasks: Atlas+Compass Warm tied #1 at 58/60 (96.7%, 0 FA) in 0.81s median (8.0x faster than Browser-Use 6.47s, 9.6x faster than Playwright MCP 7.73s) and went 2/2 on commit safety gates (B47, B59) where both baselines went 0/2.",
@@ -503,66 +527,5 @@
       "total": 93
     },
     "timestamp": "2026-12-03T14:28:44Z"
-  },
-  {
-    "timestamp": "2026-12-03T14:21:00Z",
-    "category": "benchmark",
-    "commit": "ecc7030",
-    "title": "96-job mega_bench_v3_fresh complete after Anthropic effort forwarding fix",
-    "summary": "Forwarding effort to Anthropic providers.complete() cut T1 atlas_direct cold median nearly in half (8.51s, 10/10 pass, 0 FA) and kept T1 warm at 0.39s (10/10, $0) and T2 compass at 100% (8/8 cold, 8/8 warm, 0.71s warm median, 0 FA). Remaining issues to fix next: compass_mcp X2/X3 returned answer=None (3 FA) and compass warm X6/X8 absence tasks missed plan cache.",
-    "metrics": [
-      {
-        "label": "T1 cold",
-        "value": "8.51s (10/10)"
-      },
-      {
-        "label": "T1 warm",
-        "value": "0.39s (10/10)",
-        "tone": "warm"
-      },
-      {
-        "label": "T2 compass",
-        "value": "16/16 (0 FA)",
-        "tone": "ok"
-      },
-      {
-        "label": "T2 compass_mcp",
-        "value": "13/16 (3 FA)",
-        "tone": "warn"
-      },
-      {
-        "label": "Run cost",
-        "value": "$2.28"
-      }
-    ],
-    "graphic": {
-      "type": "bars",
-      "items": [
-        {
-          "label": "T1 warm",
-          "value": 0.392,
-          "display": "0.39s",
-          "kind": "warm"
-        },
-        {
-          "label": "T2 warm",
-          "value": 0.707,
-          "display": "0.71s",
-          "kind": "warm"
-        },
-        {
-          "label": "T1 cold",
-          "value": 8.506,
-          "display": "8.51s",
-          "kind": "cold"
-        },
-        {
-          "label": "T2 cold",
-          "value": 13.983,
-          "display": "13.98s",
-          "kind": "cold"
-        }
-      ]
-    }
   }
 ]
