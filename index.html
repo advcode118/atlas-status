@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas — Live Engineering Status</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="pulse-dot" id="live-dot" title="Auto-refresh active"></span>
+        <h1>Atlas Live Status</h1>
+        <span class="mono-tag" id="commit-tag">loading…</span>
+      </div>
+      <div class="topbar-actions">
+        <span class="mono-muted" id="last-updated">Syncing…</span>
+        <button class="btn-secondary" id="refresh-btn" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <section class="panel hero-panel" aria-label="Latest benchmark latency">
+      <div class="panel-head">
+        <div>
+          <h2>Cold vs warm latency collapse</h2>
+          <p class="panel-sub" id="hero-subtitle">Median wall time (seconds) on mega_bench_v3_fresh — sea-glass is first visit, orange is Atlas reuse.</p>
+        </div>
+        <div class="legend" aria-label="Chart legend">
+          <span class="legend-item"><span class="swatch swatch-cold"></span>First visit / cold</span>
+          <span class="legend-item"><span class="swatch swatch-warm"></span>Atlas warm reuse</span>
+        </div>
+      </div>
+      <div id="hero-chart" class="chart-wrap"></div>
+    </section>
+
+    <section class="kpi-strip" id="kpi-strip" aria-label="Current headline metrics"></section>
+
+    <section class="panel" aria-label="Active focus">
+      <div class="panel-head">
+        <div>
+          <h2>Current focus</h2>
+          <p class="panel-sub" id="active-focus">Loading current workstream…</p>
+        </div>
+        <div class="mono-tag" id="spend-tag">—</div>
+      </div>
+    </section>
+
+    <section class="feed-section" aria-label="Live progress feed">
+      <div class="feed-header">
+        <h2>Progress log</h2>
+        <div class="feed-controls">
+          <span class="mono-muted" id="feed-count">0 updates</span>
+          <div class="filter-group" role="group" aria-label="Filter updates">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="benchmark" type="button">Benchmarks</button>
+            <button class="filter-btn" data-filter="fix" type="button">Fixes</button>
+            <button class="filter-btn" data-filter="milestone" type="button">Milestones</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="feed-list" class="feed-list"></div>
+
+      <div class="load-more-wrap" id="load-more-wrap" hidden>
+        <button class="btn-primary" id="load-more-btn" type="button">Load more updates</button>
+      </div>
+    </section>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
