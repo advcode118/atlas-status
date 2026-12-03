@@ -2,37 +2,37 @@
   "suite_id": "atlas_bench_50",
   "version": "1.0.0",
   "commit": "f546a1d",
-  "generated_at": "2026-12-03T17:08:53Z",
+  "generated_at": "2026-12-03T17:13:28Z",
   "total_tasks": 50,
-  "total_jobs_completed": 24,
+  "total_jobs_completed": 62,
   "overall": [
     {
       "arm_id": "atlas_warm",
       "label": "Atlas + Compass (warm)",
       "kind": "warm",
-      "n": 12,
-      "passed": 11,
-      "fa": 1,
-      "pass_pct": 91.7,
-      "med_s": 0.278,
-      "mean_s": 0.58,
-      "p90_s": 1.19,
-      "usd_total": 0.0033,
-      "usd_per_task": 0.00027
+      "n": 31,
+      "passed": 29,
+      "fa": 2,
+      "pass_pct": 93.5,
+      "med_s": 0.389,
+      "mean_s": 1.02,
+      "p90_s": 2.02,
+      "usd_total": 0.0091,
+      "usd_per_task": 0.00029
     },
     {
       "arm_id": "atlas_cold",
       "label": "Atlas + Compass (cold)",
       "kind": "cold",
-      "n": 12,
-      "passed": 11,
-      "fa": 1,
-      "pass_pct": 91.7,
-      "med_s": 8.455,
-      "mean_s": 9.64,
-      "p90_s": 14.26,
-      "usd_total": 0.2353,
-      "usd_per_task": 0.0196
+      "n": 31,
+      "passed": 29,
+      "fa": 2,
+      "pass_pct": 93.5,
+      "med_s": 9.47,
+      "mean_s": 11.6,
+      "p90_s": 17.32,
+      "usd_total": 0.6321,
+      "usd_per_task": 0.02039
     },
     {
       "arm_id": "playwright_mcp",
@@ -138,29 +138,29 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 6,
-          "passed": 5,
+          "n": 8,
+          "passed": 7,
           "fa": 1,
-          "pass_pct": 83.3,
+          "pass_pct": 87.5,
           "med_s": 0.275,
-          "mean_s": 0.58,
-          "p90_s": 1.19,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "mean_s": 0.89,
+          "p90_s": 1.24,
+          "usd_total": 0.0058,
+          "usd_per_task": 0.00072
         },
         {
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 6,
-          "passed": 5,
+          "n": 8,
+          "passed": 7,
           "fa": 1,
-          "pass_pct": 83.3,
-          "med_s": 7.991,
-          "mean_s": 8.97,
-          "p90_s": 9.47,
-          "usd_total": 0.0754,
-          "usd_per_task": 0.01257
+          "pass_pct": 87.5,
+          "med_s": 8.948,
+          "mean_s": 12.86,
+          "p90_s": 16.55,
+          "usd_total": 0.1847,
+          "usd_per_task": 0.02309
         },
         {
           "arm_id": "playwright_mcp",
@@ -202,13 +202,13 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 0,
-          "passed": 0,
-          "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
+          "n": 6,
+          "passed": 5,
+          "fa": 1,
+          "pass_pct": 83.3,
+          "med_s": 1.233,
+          "mean_s": 1.2,
+          "p90_s": 1.61,
           "usd_total": 0.0,
           "usd_per_task": 0.0
         },
@@ -216,15 +216,15 @@
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
-          "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "n": 6,
+          "passed": 5,
+          "fa": 1,
+          "pass_pct": 83.3,
+          "med_s": 15.892,
+          "mean_s": 13.84,
+          "p90_s": 17.32,
+          "usd_total": 0.1188,
+          "usd_per_task": 0.0198
         },
         {
           "arm_id": "playwright_mcp",
@@ -266,13 +266,13 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 0,
-          "passed": 0,
+          "n": 5,
+          "passed": 5,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
+          "pass_pct": 100.0,
+          "med_s": 0.226,
+          "mean_s": 0.36,
+          "p90_s": 0.51,
           "usd_total": 0.0,
           "usd_per_task": 0.0
         },
@@ -280,15 +280,15 @@
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 5,
+          "passed": 5,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 8.109,
+          "mean_s": 8.72,
+          "p90_s": 9.52,
+          "usd_total": 0.0828,
+          "usd_per_task": 0.01656
         },
         {
           "arm_id": "playwright_mcp",
@@ -330,13 +330,13 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 0,
-          "passed": 0,
+          "n": 3,
+          "passed": 3,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
+          "pass_pct": 100.0,
+          "med_s": 5.221,
+          "mean_s": 3.83,
+          "p90_s": 5.22,
           "usd_total": 0.0,
           "usd_per_task": 0.0
         },
@@ -344,15 +344,15 @@
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 3,
+          "passed": 3,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 16.673,
+          "mean_s": 16.25,
+          "p90_s": 16.67,
+          "usd_total": 0.0551,
+          "usd_per_task": 0.01838
         },
         {
           "arm_id": "playwright_mcp",
@@ -394,13 +394,13 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 0,
-          "passed": 0,
+          "n": 3,
+          "passed": 3,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
+          "pass_pct": 100.0,
+          "med_s": 0.16,
+          "mean_s": 0.23,
+          "p90_s": 0.16,
           "usd_total": 0.0,
           "usd_per_task": 0.0
         },
@@ -408,15 +408,15 @@
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 3,
+          "passed": 3,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 5.54,
+          "mean_s": 6.48,
+          "p90_s": 5.54,
+          "usd_total": 0.0309,
+          "usd_per_task": 0.01029
         },
         {
           "arm_id": "playwright_mcp",
@@ -945,7 +945,28 @@
       "site": "www.iana.org",
       "prompt": "On https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml, find both HTTP status code 451 and HTTP status code 421 and return their exact descriptions and RFC r",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.79,
+          "usd": 0.0351,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.24,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B14_iana_uri_mailto_ws",
@@ -954,7 +975,28 @@
       "site": "www.iana.org",
       "prompt": "On https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml, find the URI schemes `mailto` and `ws` and return their descriptions and RFC references.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 37.25,
+          "usd": 0.0742,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 3.38,
+          "usd": 0.0058,
+          "calls": 1,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B15_saucedemo_hilo",
@@ -963,7 +1005,28 @@
       "site": "www.saucedemo.com",
       "prompt": "On https://www.saucedemo.com/, sign in with username 'standard_user' and password 'secret_sauce', sort the products by 'Price (high to low)', add the 2 most expensive items to the ",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 17.32,
+          "usd": 0.0194,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 1.31,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B16_saucedemo_lohi",
@@ -972,7 +1035,28 @@
       "site": "www.saucedemo.com",
       "prompt": "On https://www.saucedemo.com/, sign in with username 'standard_user' and password 'secret_sauce', sort the products by 'Price (low to high)', add the 2 cheapest items to the cart, ",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 15.06,
+          "usd": 0.0187,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 1.77,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B17_quotes_js_p2",
@@ -981,7 +1065,28 @@
       "site": "quotes.toscrape.com",
       "prompt": "On https://quotes.toscrape.com/js/, wait for the JavaScript-rendered quotes to load, click Next to go to page 2, and return the author and opening sentence of the first quote on pa",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 16.72,
+          "usd": 0.0242,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 1.16,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B18_quotes_js_p3",
@@ -990,7 +1095,28 @@
       "site": "quotes.toscrape.com",
       "prompt": "On https://quotes.toscrape.com/js/, navigate through the JavaScript-rendered pagination to page 3 and return the author and opening words of the first quote on page 3.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 9.94,
+          "usd": 0.0096,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 1.61,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B19_tables_due_max",
@@ -999,7 +1125,28 @@
       "site": "the-internet.herokuapp.com",
       "prompt": "On https://the-internet.herokuapp.com/tables, find the person with the highest Due amount in Example 1 (#table1) and return their full name, email address, and Due amount.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 18.33,
+          "usd": 0.0372,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.93,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B20_tables_bach_row",
@@ -1008,7 +1155,28 @@
       "site": "the-internet.herokuapp.com",
       "prompt": "On https://the-internet.herokuapp.com/tables, find Frank Bach in Example 1 (#table1) and return his email address, Due amount, and web site URL.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.68,
+          "usd": 0.0097,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.44,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B21_ws_laptops_p3",
@@ -1017,7 +1185,28 @@
       "site": "webscraper.io",
       "prompt": "Starting from https://webscraper.io/test-sites/e-commerce/static/computers/laptops, navigate to page 3 of the laptop catalog and return the full product title and price of the firs",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.11,
+          "usd": 0.0124,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.23,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B22_ws_laptops_p4",
@@ -1026,7 +1215,28 @@
       "site": "webscraper.io",
       "prompt": "Starting from https://webscraper.io/test-sites/e-commerce/static/computers/laptops, navigate to page 4 of the laptop catalog and return the full product title and price of the firs",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 16.84,
+          "usd": 0.0408,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.51,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B23_ws_tablets_p2",
@@ -1035,7 +1245,28 @@
       "site": "webscraper.io",
       "prompt": "Starting from https://webscraper.io/test-sites/e-commerce/static/computers/tablets, navigate to page 2 of the tablets catalog and return the product title and price of the first ta",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.52,
+          "usd": 0.0133,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.23,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B24_ws_phones_p1",
@@ -1044,7 +1275,28 @@
       "site": "webscraper.io",
       "prompt": "On https://webscraper.io/test-sites/e-commerce/static/phones/touch, return the product title and price of the first touch phone listed on page 1.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.3,
+          "usd": 0.0076,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.21,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B25_openssl_version_fmt",
@@ -1053,7 +1305,28 @@
       "site": "openssl-library.org",
       "prompt": "On https://openssl-library.org/policies/releasestrat/, return the OpenSSL 3.0.0+ versioning scheme format (the MAJOR/MINOR/PATCH pattern).",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.83,
+          "usd": 0.0086,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.61,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B26_hn_algolia_sqlite",
@@ -1062,7 +1335,28 @@
       "site": "hn.algolia.com",
       "prompt": "Starting at https://hn.algolia.com/, use the search box to search for 'Show HN: 22 GB of Hacker News in SQLite' and return the author username and domain/URL of the matching story.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 16.67,
+          "usd": 0.0154,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.22,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B27_hn_algolia_duckdb",
@@ -1071,7 +1365,28 @@
       "site": "hn.algolia.com",
       "prompt": "Starting at https://hn.algolia.com/, use the search box to search for 'Show HN: DuckDB community extension for prefiltered HNSW' and return the author username and GitHub repositor",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 27.5,
+          "usd": 0.0327,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.76,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B28_debian_11",
@@ -1080,7 +1395,28 @@
       "site": "www.debian.org",
       "prompt": "On https://www.debian.org/releases/bullseye/, return the initial release date of Debian 11 (bullseye).",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.57,
+          "usd": 0.007,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.5,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B29_apache_license_txt",
@@ -1089,7 +1425,28 @@
       "site": "www.apache.org",
       "prompt": "On https://www.apache.org/licenses/LICENSE-2.0.txt, return the license version date (month and year) and the exact title of section 2.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.34,
+          "usd": 0.0165,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.16,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B30_kernel_doc_rst",
@@ -1098,7 +1455,28 @@
       "site": "www.kernel.org",
       "prompt": "On https://www.kernel.org/doc/html/latest/_sources/index.rst.txt, return the top-level document title.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.54,
+          "usd": 0.0062,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.15,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B31_rfc7725_meta",
@@ -1107,7 +1485,28 @@
       "site": "www.rfc-editor.org",
       "prompt": "On https://www.rfc-editor.org/rfc/rfc7725.html, return the author name, publication month and year, and the full title of RFC 7725.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.56,
+          "usd": 0.0082,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.38,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B32_rfc6585_meta",
