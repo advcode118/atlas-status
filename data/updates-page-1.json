@@ -1,5 +1,49 @@
 [
   {
+    "category": "milestone",
+    "commit": "72831ab",
+    "title": "60/60 (100% pass, 0 FA) across every Atlas, Compass & CompassMCP arm on mega_bench_v3_fresh",
+    "summary": "Fixed two silent siteprobe._CACHE str-key unpacking bugs in drift.py and compiled.py (eliminating two redundant synchronous HTTP GETs per cold task) and added an explicit ungrounded-compute hint in CompassEngine. Full 60-job run hit 100% pass with 0 false accepts across every arm: T1 atlas_direct cold 7.14s (10/10), shape 6.07s (4/4), warm 0.347s (10/10, $0); T2 compass cold 11.27s (8/8), warm 0.68s (8/8); T2 compass_mcp cold 8/8 (0 FA), warm 8/8 at 4.21s (2x faster, 3x cheaper). Total 60-job spend: $1.59.",
+    "metrics": [
+      {
+        "label": "Total pass",
+        "value": "60/60 (100%)",
+        "tone": "ok"
+      },
+      {
+        "label": "False accepts",
+        "value": "0",
+        "tone": "ok"
+      },
+      {
+        "label": "T1 warm",
+        "value": "0.35s ($0)",
+        "tone": "warm"
+      },
+      {
+        "label": "T2 compass",
+        "value": "11.27s cold / 0.68s warm",
+        "tone": "warm"
+      },
+      {
+        "label": "MCP warm",
+        "value": "4.21s (8/8)",
+        "tone": "warm"
+      },
+      {
+        "label": "60-job cost",
+        "value": "$1.59"
+      }
+    ],
+    "graphic": {
+      "type": "pass_bar",
+      "label": "All Atlas + Compass + MCP jobs",
+      "passed": 60,
+      "total": 60
+    },
+    "timestamp": "2026-12-03T15:45:12Z"
+  },
+  {
     "category": "benchmark",
     "commit": "944e84c",
     "title": "60-job mega_bench_v3_fresh verification: 0 FA across all arms, T1 cold 7.19s, Compass cold 12.28s, MCP warm 4.24s",
