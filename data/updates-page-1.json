@@ -1,6 +1,75 @@
 [
   {
     "category": "benchmark",
+    "commit": "26581f6",
+    "title": "New mega_bench_webvoyager_v1 (WebArena/Mind2Web/WebVoyager interactive suite): Compass 4/4 (0 FA), Atlas 0.40s\u20131.25s warm on JS SPA / pagination / tables",
+    "summary": "Tested real interactive workflows: SauceDemo login+sort+cart+checkout SPA, quotes.toscrape.com/js JS-only SPA pagination, webscraper.io multi-page laptop catalog, sortable HTML tables, MetaCPAN live search, and cross-site arithmetic. T2 Compass went 4/4 (100%, 0 FA; WVX2 480KB SQLite+Debian fixed by d3ec105 date_iso and replayed warm in 1.55s $0 vs 8.29s Browser-Use / 11.69s Playwright MCP). T1 Atlas passed JS SPA (1.25s warm), pagination (0.40s warm), and sortable table (0.92s warm) with 0 FA, and exposed two real interactive gaps: WV1 checkout-review AST guard (#checkout) and WV5 MetaCPAN search write-audit stop.",
+    "metrics": [
+      {
+        "label": "T2 Compass",
+        "value": "4/4 (0 FA, 3.00s warm)",
+        "tone": "ok"
+      },
+      {
+        "label": "WVX2 warm",
+        "value": "1.55s ($0)",
+        "tone": "warm"
+      },
+      {
+        "label": "T1 JS SPA warm",
+        "value": "1.25s ($0)",
+        "tone": "warm"
+      },
+      {
+        "label": "T1 Pagination warm",
+        "value": "0.40s ($0)",
+        "tone": "warm"
+      },
+      {
+        "label": "T1 Playwright MCP",
+        "value": "4/5 (1 FA)",
+        "tone": "warn"
+      }
+    ],
+    "graphic": {
+      "type": "bars",
+      "items": [
+        {
+          "label": "WV3 Atlas warm",
+          "value": 0.4,
+          "display": "0.40s",
+          "kind": "warm"
+        },
+        {
+          "label": "WV4 Atlas warm",
+          "value": 0.92,
+          "display": "0.92s",
+          "kind": "warm"
+        },
+        {
+          "label": "WV2 JS warm",
+          "value": 1.25,
+          "display": "1.25s",
+          "kind": "warm"
+        },
+        {
+          "label": "WVX2 Comp warm",
+          "value": 1.55,
+          "display": "1.55s",
+          "kind": "warm"
+        },
+        {
+          "label": "T1 BU cold",
+          "value": 8.43,
+          "display": "8.43s",
+          "kind": "cold"
+        }
+      ]
+    },
+    "timestamp": "2026-12-03T16:32:06Z"
+  },
+  {
+    "category": "benchmark",
     "commit": "3f0b2cd",
     "title": "New mega_bench_hard_v1 head-to-head: Atlas T1 12/12 (0.28s warm), 0 FA on Compass/MCP vs FA on Playwright MCP & Browser-Use",
     "summary": "Built and ran pre-registered mega_bench_hard_v1 (multi-hop root->docs navigation, 480KB SQLite release log, dependent IANA->RFC7725 cross-site chain, 3-site ordering+span math, 3-site partial-absence trap). Track 1: atlas_direct 12/12 (100%, 0 FA), warm median 0.28s ($0) vs playwright_mcp 6.69s & browser_use 6.49s; shape variants 2/2 in 1.89s-2.59s. Track 2: BOTH playwright_mcp (3/4, 1 FA) and browser_use (3/4, 1 FA) hallucinated on HX4 partial absence; Compass (0 FA, HX1 warm 0.95s $0) and CompassMCP (3/4 cold & warm, 0 FA, HX1 warm 3.12s, HX2 3-site warm 4.50s $0.0036) had zero false accepts. Next: fix HX3 480KB SQLite abstention.",
