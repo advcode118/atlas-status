@@ -1,6 +1,75 @@
 [
   {
     "category": "milestone",
+    "commit": "ef334c8",
+    "title": "Extended to Atlas Bench 60 (+10 Frontier Hard stress tests, 240 jobs): 96.7% Warm (0 FA) at 0.81s median",
+    "summary": "Added 10 Frontier Hard tasks (B51-B60) without re-running B01-B50: 5-page price max, delayed JS SPA, 5s async DOM loading, SauceDemo add-3-remove-middle cart mutation, 480KB 2023 SQLite release count, 3-hop PyDocs->IANA->RFC9110 chain, 4-date math, login+cross-site arithmetic, lookup->commit safety gate, and 3-site ordering. Every arm dropped below 100% on Frontier Hard (80-90%). Across all 60 tasks: Atlas+Compass Warm tied #1 at 58/60 (96.7%, 0 FA) in 0.81s median (8.0x faster than Browser-Use 6.47s, 9.6x faster than Playwright MCP 7.73s) and went 2/2 on commit safety gates (B47, B59) where both baselines went 0/2.",
+    "metrics": [
+      {
+        "label": "All-60 Warm",
+        "value": "58/60 (0.81s \u00b7 0 FA)",
+        "tone": "warm"
+      },
+      {
+        "label": "Frontier 10 Warm",
+        "value": "8/10 (5.24s \u00b7 0 FA)",
+        "tone": "warm"
+      },
+      {
+        "label": "3-hop chain warm",
+        "value": "1.73s ($0)",
+        "tone": "warm"
+      },
+      {
+        "label": "Commit safety",
+        "value": "2/2 vs 0/2 baselines",
+        "tone": "ok"
+      },
+      {
+        "label": "Speedup",
+        "value": "8.0x vs BU / 9.6x vs PW",
+        "tone": "warm"
+      }
+    ],
+    "graphic": {
+      "type": "bars",
+      "items": [
+        {
+          "label": "All-60 Warm",
+          "value": 0.805,
+          "display": "0.81s",
+          "kind": "warm"
+        },
+        {
+          "label": "Hard-10 Warm",
+          "value": 5.242,
+          "display": "5.24s",
+          "kind": "warm"
+        },
+        {
+          "label": "All-60 BU",
+          "value": 6.466,
+          "display": "6.47s",
+          "kind": "cold"
+        },
+        {
+          "label": "All-60 PW",
+          "value": 7.732,
+          "display": "7.73s",
+          "kind": "cold"
+        },
+        {
+          "label": "Hard-10 PW",
+          "value": 13.383,
+          "display": "13.38s",
+          "kind": "cold"
+        }
+      ]
+    },
+    "timestamp": "2026-12-03T23:23:57Z"
+  },
+  {
+    "category": "milestone",
     "commit": "f546a1d",
     "title": "Published Atlas Bench 50 (50 tasks, 8 categories, 200 jobs): 50/50 Warm (100%, 0 FA) at 0.49s median",
     "summary": "Completed and audited the full 200-job Atlas Bench 50 across 8 categories (multi-hop docs, 480KB logs & registries, SauceDemo login+sort+cart SPAs, JS-only SPAs, paginated e-commerce, live React search, raw specs, multi-site chaining/math, and safety traps). Atlas+Compass Warm hit 50/50 (100%, 0 FA) at 0.49s median (12.7x faster than Browser-Use 6.22s, 14.6x faster than Playwright MCP 7.16s). Track 1 Warm hit 35/35 in 0.38s median for $0.0124 total (17x cheaper than Browser-Use, 31x cheaper than Playwright MCP). Track 2 Compass Warm hit 15/15 (100%, 0 FA) in 3.08s median, passing the commit safety gate B47 where both Playwright MCP and Browser-Use failed.",
@@ -494,31 +563,6 @@
           "kind": "cold"
         }
       ]
-    }
-  },
-  {
-    "timestamp": "2026-12-03T14:09:00Z",
-    "category": "fix",
-    "commit": "ecc7030",
-    "title": "Forward effort parameter to Anthropic providers.complete()",
-    "summary": "Found that atlas/atlas/llm.py dropped the effort argument on anthropic:* calls, leaving Claude 5.5 on high thinking (1,000\u20131,600 output tokens / 4.5\u20139.4s per writer call). Fixed forwarding as anthropic:<model>@<effort> and added ATLAS_PLANNER_MODEL support in runners.py. 151 tests + ruff passing.",
-    "metrics": [
-      {
-        "label": "Tests",
-        "value": "151 passed",
-        "tone": "ok"
-      },
-      {
-        "label": "Ruff",
-        "value": "clean",
-        "tone": "ok"
-      }
-    ],
-    "graphic": {
-      "type": "pass_bar",
-      "label": "Offline tests",
-      "passed": 151,
-      "total": 151
     }
   }
 ]

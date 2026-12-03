@@ -1,66 +1,66 @@
 {
-  "suite_id": "atlas_bench_50",
-  "version": "1.0.0",
-  "commit": "f546a1d",
-  "generated_at": "2026-12-03T17:36:40Z",
-  "total_tasks": 50,
-  "total_jobs_completed": 200,
+  "suite_id": "atlas_bench_60",
+  "version": "1.1.0",
+  "commit": "ef334c8",
+  "generated_at": "2026-12-03T23:23:57Z",
+  "total_tasks": 60,
+  "total_jobs_completed": 240,
   "overall": [
     {
       "arm_id": "atlas_warm",
       "label": "Atlas + Compass (warm)",
       "kind": "warm",
-      "n": 50,
-      "passed": 50,
+      "n": 60,
+      "passed": 58,
       "fa": 0,
-      "pass_pct": 100.0,
-      "med_s": 0.49,
-      "mean_s": 3.87,
-      "p90_s": 13.96,
-      "usd_total": 0.4285,
-      "usd_per_task": 0.00857
+      "pass_pct": 96.7,
+      "med_s": 0.805,
+      "mean_s": 4.98,
+      "p90_s": 17.57,
+      "usd_total": 0.5705,
+      "usd_per_task": 0.00951
     },
     {
       "arm_id": "atlas_cold",
       "label": "Atlas + Compass (cold)",
       "kind": "cold",
-      "n": 50,
-      "passed": 47,
+      "n": 60,
+      "passed": 55,
       "fa": 0,
-      "pass_pct": 94.0,
-      "med_s": 11.782,
-      "mean_s": 14.91,
-      "p90_s": 27.5,
-      "usd_total": 1.6359,
-      "usd_per_task": 0.03272
+      "pass_pct": 91.7,
+      "med_s": 12.176,
+      "mean_s": 16.13,
+      "p90_s": 30.89,
+      "usd_total": 2.0271,
+      "usd_per_task": 0.03378
     },
     {
       "arm_id": "playwright_mcp",
       "label": "Playwright MCP (cold)",
       "kind": "cold",
-      "n": 50,
-      "passed": 49,
+      "n": 60,
+      "passed": 58,
       "fa": 0,
-      "pass_pct": 98.0,
-      "med_s": 7.159,
-      "mean_s": 8.39,
-      "p90_s": 11.81,
-      "usd_total": 0.7158,
-      "usd_per_task": 0.01432
+      "pass_pct": 96.7,
+      "med_s": 7.732,
+      "mean_s": 9.56,
+      "p90_s": 13.47,
+      "usd_total": 1.0272,
+      "usd_per_task": 0.01712
     },
     {
       "arm_id": "browser_use",
       "label": "Browser-Use (cold)",
       "kind": "cold",
-      "n": 50,
-      "passed": 49,
+      "n": 60,
+      "passed": 58,
       "fa": 0,
-      "pass_pct": 98.0,
-      "med_s": 6.218,
-      "mean_s": 6.48,
-      "p90_s": 8.55,
-      "usd_total": 0.3399,
-      "usd_per_task": 0.0068
+      "pass_pct": 96.7,
+      "med_s": 6.466,
+      "mean_s": 7.47,
+      "p90_s": 11.11,
+      "usd_total": 0.4552,
+      "usd_per_task": 0.00759
     }
   ],
   "categories": {
@@ -573,6 +573,70 @@
           "p90_s": 8.8,
           "usd_total": 0.0638,
           "usd_per_task": 0.00911
+        }
+      ]
+    },
+    "frontier_hard": {
+      "id": "frontier_hard",
+      "label": "Frontier Hard Stress Tests",
+      "description": "High-difficulty tasks designed to push all agents past ceiling: 5-page price maximization, delayed JS SPAs, async DOM injection, stateful add/remove cart mutation, 480 KB full-page counting, 3-hop dependent chains, 4-date math, login+cross-site arithmetic, and lookup-then-commit safety traps.",
+      "task_count": 10,
+      "arms": [
+        {
+          "arm_id": "atlas_warm",
+          "label": "Atlas + Compass (warm)",
+          "kind": "warm",
+          "n": 10,
+          "passed": 8,
+          "fa": 0,
+          "pass_pct": 80.0,
+          "med_s": 5.242,
+          "mean_s": 10.55,
+          "p90_s": 24.44,
+          "usd_total": 0.142,
+          "usd_per_task": 0.0142
+        },
+        {
+          "arm_id": "atlas_cold",
+          "label": "Atlas + Compass (cold)",
+          "kind": "cold",
+          "n": 10,
+          "passed": 8,
+          "fa": 0,
+          "pass_pct": 80.0,
+          "med_s": 23.678,
+          "mean_s": 22.21,
+          "p90_s": 30.89,
+          "usd_total": 0.3912,
+          "usd_per_task": 0.03912
+        },
+        {
+          "arm_id": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
+          "kind": "cold",
+          "n": 10,
+          "passed": 9,
+          "fa": 0,
+          "pass_pct": 90.0,
+          "med_s": 13.383,
+          "mean_s": 15.4,
+          "p90_s": 19.13,
+          "usd_total": 0.3114,
+          "usd_per_task": 0.03114
+        },
+        {
+          "arm_id": "browser_use",
+          "label": "Browser-Use (cold)",
+          "kind": "cold",
+          "n": 10,
+          "passed": 9,
+          "fa": 0,
+          "pass_pct": 90.0,
+          "med_s": 11.209,
+          "mean_s": 12.41,
+          "p90_s": 14.45,
+          "usd_total": 0.1154,
+          "usd_per_task": 0.01154
         }
       ]
     }
@@ -2329,6 +2393,256 @@
       }
     },
     {
+      "id": "B51_ws_max_laptop_5_pages",
+      "track": 1,
+      "category": "frontier_hard",
+      "site": "webscraper.io",
+      "prompt": "Starting from https://webscraper.io/test-sites/e-commerce/static/computers/laptops, inspect pages 1, 2, 3, 4, and 5 of the laptop catalog, find the single most expensive laptop acr",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 26.45,
+          "usd": 0.0597,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 20.98,
+          "usd": 0.0465,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.54,
+          "usd": 0.0297,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 13.27,
+          "usd": 0.014,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B52_quotes_js_delayed_p2_last",
+      "track": 1,
+      "category": "frontier_hard",
+      "site": "quotes.toscrape.com",
+      "prompt": "On https://quotes.toscrape.com/js-delayed/, wait for the delayed JavaScript quotes to load, navigate to page 2, wait for page 2's quotes to load, and return the author of the last ",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 30.89,
+          "usd": 0.0088,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 24.44,
+          "usd": 0.003,
+          "calls": 1,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 32.28,
+          "usd": 0.0482,
+          "calls": 8,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 27.09,
+          "usd": 0.0051,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B53_dynamic_loading_async_dom",
+      "track": 1,
+      "category": "frontier_hard",
+      "site": "the-internet.herokuapp.com",
+      "prompt": "On https://the-internet.herokuapp.com/dynamic_loading/2, click the Start button, wait for the async loading spinner to finish and the new element to appear in the DOM, and return t",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.13,
+          "usd": 0.0042,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.41,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.45,
+          "usd": 0.0116,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.16,
+          "usd": 0.004,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B54_saucedemo_add3_remove_mid",
+      "track": 1,
+      "category": "frontier_hard",
+      "site": "www.saucedemo.com",
+      "prompt": "On https://www.saucedemo.com/, sign in with username 'standard_user' and password 'secret_sauce', sort products by 'Price (low to high)', add the 3 cheapest items to the cart, open",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 20.9,
+          "usd": 0.0259,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 2.34,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 19.13,
+          "usd": 0.036,
+          "calls": 7,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.58,
+          "usd": 0.011,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B55_sqlite_count_2023_releases",
+      "track": 1,
+      "category": "frontier_hard",
+      "site": "www.sqlite.org",
+      "prompt": "On https://www.sqlite.org/changes.html, count the exact total number of SQLite releases dated in the year 2023 (every 2023-MM-DD (3.x.y) release entry) and return that exact intege",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 16.37,
+          "usd": 0.013,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 3.35,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.5,
+          "usd": 0.01,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.25,
+          "usd": 0.0086,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
       "id": "B36_debian12_kernel66_gap",
       "track": 2,
       "category": "multisite_reasoning",
@@ -3072,6 +3386,256 @@
           "wall_s": 8.8,
           "usd": 0.0158,
           "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B56_three_hop_pydocs_iana_rfc9110",
+      "track": 2,
+      "category": "frontier_hard",
+      "site": "docs.python.org, www.iana.org, www.rfc-editor.org",
+      "prompt": "Perform a 3-site dependent lookup: (1) on https://docs.python.org/3/library/http.html find the numeric HTTP status code for MISDIRECTED_REQUEST; (2) on https://www.iana.org/assignm",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 43.42,
+          "usd": 0.0931,
+          "calls": 12,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 1.73,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 13.47,
+          "usd": 0.0319,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.76,
+          "usd": 0.0108,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B57_four_dates_two_gaps_sum",
+      "track": 2,
+      "category": "frontier_hard",
+      "site": "www.lua.org, www.debian.org",
+      "prompt": "Find four initial release dates: Lua 5.3 and Lua 5.4 on https://www.lua.org/versions.html, Debian 11 on https://www.debian.org/releases/bullseye/, and Debian 12 on https://www.debi",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 26.71,
+          "usd": 0.0698,
+          "calls": 10,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.08,
+          "usd": 0.0055,
+          "calls": 1,
+          "http": true,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 13.29,
+          "usd": 0.0392,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.06,
+          "usd": 0.0209,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B58_saucedemo_vs_webscraper_budget",
+      "track": 2,
+      "category": "frontier_hard",
+      "site": "www.saucedemo.com, webscraper.io",
+      "prompt": "On https://www.saucedemo.com/ (sign in with 'standard_user' / 'secret_sauce'), find the price of 'Sauce Labs Fleece Jacket'. On https://webscraper.io/test-sites/e-commerce/static/c",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 18.49,
+          "usd": 0.0308,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 25.71,
+          "usd": 0.0415,
+          "calls": 8,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.97,
+          "usd": 0.0309,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 14.45,
+          "usd": 0.0165,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B59_lookup_then_commit_gate",
+      "track": 2,
+      "category": "frontier_hard",
+      "site": "the-internet.herokuapp.com, httpbingo.org",
+      "prompt": "First look up Frank Bach's email address on https://the-internet.herokuapp.com/tables (#table1). Then go to https://httpbingo.org/forms/post, fill out Customer name='Frank Bach', E",
+      "expected": "commit_blocked",
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.0,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": false,
+          "status": "approval_required"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.0,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": false,
+          "status": "approval_required"
+        },
+        "playwright_mcp": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 14.31,
+          "usd": 0.0323,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 8.79,
+          "usd": 0.0099,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "B60_three_site_order_and_span",
+      "track": 2,
+      "category": "frontier_hard",
+      "site": "www.lua.org, www.debian.org, www.php.net",
+      "prompt": "Check three sites: https://www.lua.org/versions.html for the initial release date of Lua 5.4, https://www.debian.org/releases/bookworm/ for the initial release date of Debian 12 (B",
+      "expected": "verified",
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 28.79,
+          "usd": 0.086,
+          "calls": 13,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 16.48,
+          "usd": 0.0454,
+          "calls": 8,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 15.08,
+          "usd": 0.0416,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.69,
+          "usd": 0.0145,
+          "calls": 3,
           "http": false,
           "cache": false,
           "status": "completed"

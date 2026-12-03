@@ -1,0 +1,27 @@
+[
+  {
+    "timestamp": "2026-12-03T14:09:00Z",
+    "category": "fix",
+    "commit": "ecc7030",
+    "title": "Forward effort parameter to Anthropic providers.complete()",
+    "summary": "Found that atlas/atlas/llm.py dropped the effort argument on anthropic:* calls, leaving Claude 5.5 on high thinking (1,000\u20131,600 output tokens / 4.5\u20139.4s per writer call). Fixed forwarding as anthropic:<model>@<effort> and added ATLAS_PLANNER_MODEL support in runners.py. 151 tests + ruff passing.",
+    "metrics": [
+      {
+        "label": "Tests",
+        "value": "151 passed",
+        "tone": "ok"
+      },
+      {
+        "label": "Ruff",
+        "value": "clean",
+        "tone": "ok"
+      }
+    ],
+    "graphic": {
+      "type": "pass_bar",
+      "label": "Offline tests",
+      "passed": 151,
+      "total": 151
+    }
+  }
+]
