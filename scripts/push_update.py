@@ -52,7 +52,7 @@ def main() -> None:
         entry.setdefault("timestamp", datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
         updates.insert(0, entry)
 
-    for key in ("commit", "active_focus", "spend_summary", "hero_subtitle", "hero_bars", "kpis"):
+    for key in ("commit", "active_focus", "spend_summary", "hero_subtitle", "hero_bars", "acc_subtitle", "accuracy_bars", "kpis"):
         if key in payload:
             manifest[key] = payload[key]
 

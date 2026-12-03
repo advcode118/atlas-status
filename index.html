@@ -23,19 +23,35 @@
       </div>
     </header>
 
-    <section class="panel hero-panel" aria-label="Latest benchmark latency">
-      <div class="panel-head">
-        <div>
-          <h2>Cold vs warm latency collapse</h2>
-          <p class="panel-sub" id="hero-subtitle">Median wall time (seconds) on mega_bench_v3_fresh — sea-glass is first visit, orange is Atlas reuse.</p>
+    <div class="charts-grid">
+      <section class="panel hero-panel" aria-label="Latest benchmark latency">
+        <div class="panel-head">
+          <div>
+            <h2>Cold vs warm latency</h2>
+            <p class="panel-sub" id="hero-subtitle">Median wall time (s) — sea-glass is first visit, orange is Atlas reuse.</p>
+          </div>
+          <div class="legend" aria-label="Latency legend">
+            <span class="legend-item"><span class="swatch swatch-cold"></span>Cold</span>
+            <span class="legend-item"><span class="swatch swatch-warm"></span>Warm reuse</span>
+          </div>
         </div>
-        <div class="legend" aria-label="Chart legend">
-          <span class="legend-item"><span class="swatch swatch-cold"></span>First visit / cold</span>
-          <span class="legend-item"><span class="swatch swatch-warm"></span>Atlas warm reuse</span>
+        <div id="hero-chart" class="chart-wrap"></div>
+      </section>
+
+      <section class="panel hero-panel" aria-label="Latest benchmark accuracy">
+        <div class="panel-head">
+          <div>
+            <h2>Accuracy &amp; false accepts</h2>
+            <p class="panel-sub" id="acc-subtitle">Pass rate and false-accept count per arm (mega_bench_v3_fresh).</p>
+          </div>
+          <div class="legend" aria-label="Accuracy legend">
+            <span class="legend-item"><span class="swatch swatch-ok"></span>Pass</span>
+            <span class="legend-item"><span class="swatch swatch-err"></span>False accept</span>
+          </div>
         </div>
-      </div>
-      <div id="hero-chart" class="chart-wrap"></div>
-    </section>
+        <div id="accuracy-chart" class="chart-wrap"></div>
+      </section>
+    </div>
 
     <section class="kpi-strip" id="kpi-strip" aria-label="Current headline metrics"></section>
 

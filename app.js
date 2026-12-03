@@ -30,30 +30,66 @@ function renderHeroChart(bars) {
     wrap.innerHTML = '<p class="mono-muted">No benchmark bars yet.</p>';
     return;
   }
-  const w = Math.max(560, wrap.clientWidth || 800);
-  const rowH = 34;
-  const labelW = 195;
-  const rightPad = 72;
-  const chartW = w - labelW - rightPad;
-  const h = bars.length * rowH + 24;
+  const w = Math.max(420, wrap.clientWidth || 520);
+  const rowH = 30;
+  const labelW = 175;
+  const rightPad = 62;
+  const chartW = Math.max(120, w - labelW - rightPad);
+  const h = bars.length * rowH + 16;
   const maxVal = Math.max(...bars.map(b => b.value), 1);
 
   const rows = bars.map((b, i) => {
-    const y = i * rowH + 8;
+    const y = i * rowH + 6;
     const bw = Math.max(3, (b.value / maxVal) * chartW);
     const fill = b.kind === 'warm' ? '#F2601F' : '#2AA3AF';
     const valStr = `${b.value.toFixed(2)}s`;
     return `
       <g class="bar-row">
-        <text x="${labelW - 12}" y="${y + 16}" text-anchor="end" fill="#E8E6DF" font-family="Martian Mono, monospace" font-size="11">${esc(b.label)}</text>
-        <rect x="${labelW}" y="${y + 4}" width="${chartW}" height="16" rx="4" fill="#18201D" />
-        <rect x="${labelW}" y="${y + 4}" width="${bw.toFixed(1)}" height="16" rx="4" fill="${fill}" />
-        <text x="${labelW + bw + 8}" y="${y + 16}" fill="${b.kind === 'warm' ? '#F2601F' : '#8C948F'}" font-family="Martian Mono, monospace" font-size="11">${valStr}</text>
+        <text x="${labelW - 10}" y="${y + 15}" text-anchor="end" fill="#E8E6DF" font-family="Martian Mono, monospace" font-size="10.5">${esc(b.label)}</text>
+        <rect x="${labelW}" y="${y + 3}" width="${chartW}" height="15" rx="4" fill="#18201D" />
+        <rect x="${labelW}" y="${y + 3}" width="${bw.toFixed(1)}" height="15" rx="4" fill="${fill}" />
+        <text x="${labelW + bw + 6}" y="${y + 15}" fill="${b.kind === 'warm' ? '#F2601F' : '#8C948F'}" font-family="Martian Mono, monospace" font-size="10.5">${valStr}</text>
       </g>
     `;
   }).join('');
 
   wrap.innerHTML = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Median latency bars">${rows}</svg>`;
+}
+
+function renderAccuracyChart(bars) {
+  const wrap = document.getElementById('accuracy-chart');
+  if (!wrap) return;
+  if (!bars || !bars.length) {
+    wrap.innerHTML = '<p class="mono-muted">No accuracy data yet.</p>';
+    return;
+  }
+  const w = Math.max(420, wrap.clientWidth || 520);
+  const rowH = 30;
+  const labelW = 175;
+  const rightPad = 112;
+  const chartW = Math.max(110, w - labelW - rightPad);
+  const h = bars.length * rowH + 16;
+
+  const rows = bars.map((b, i) => {
+    const y = i * rowH + 6;
+    const total = Math.max(1, b.total || 1);
+    const passW = (b.passed / total) * chartW;
+    const faW = ((b.fa || 0) / total) * chartW;
+    const pct = Math.round((b.passed / total) * 100);
+    const faTag = (b.fa || 0) > 0 ? ` · ${b.fa} FA` : ' · 0 FA';
+    const textCol = (b.fa || 0) > 0 ? '#FF4D4D' : '#3FAE66';
+    return `
+      <g class="bar-row">
+        <text x="${labelW - 10}" y="${y + 15}" text-anchor="end" fill="#E8E6DF" font-family="Martian Mono, monospace" font-size="10.5">${esc(b.label)}</text>
+        <rect x="${labelW}" y="${y + 3}" width="${chartW}" height="15" rx="4" fill="#18201D" />
+        ${passW > 0 ? `<rect x="${labelW}" y="${y + 3}" width="${passW.toFixed(1)}" height="15" rx="4" fill="#3FAE66" />` : ''}
+        ${faW > 0 ? `<rect x="${(labelW + passW).toFixed(1)}" y="${y + 3}" width="${faW.toFixed(1)}" height="15" rx="2" fill="#FF4D4D" />` : ''}
+        <text x="${labelW + chartW + 8}" y="${y + 15}" fill="${textCol}" font-family="Martian Mono, monospace" font-size="10.5">${pct}% (${b.passed}/${total})${faTag}</text>
+      </g>
+    `;
+  }).join('');
+
+  wrap.innerHTML = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Accuracy bars">${rows}</svg>`;
 }
 
 function renderKpis(kpis) {
@@ -181,7 +217,12 @@ async function init(reset = true) {
     if (manifest.hero_subtitle) {
       document.getElementById('hero-subtitle').textContent = manifest.hero_subtitle;
     }
+    if (manifest.acc_subtitle) {
+      const el = document.getElementById('acc-subtitle');
+      if (el) el.textContent = manifest.acc_subtitle;
+    }
     renderHeroChart(manifest.hero_bars || []);
+    renderAccuracyChart(manifest.accuracy_bars || []);
     renderKpis(manifest.kpis || []);
 
     if (reset) {
@@ -206,7 +247,10 @@ document.querySelectorAll('.filter-btn').forEach(btn => {
 });
 
 window.addEventListener('resize', () => {
-  if (state.manifest) renderHeroChart(state.manifest.hero_bars || []);
+  if (state.manifest) {
+    renderHeroChart(state.manifest.hero_bars || []);
+    renderAccuracyChart(state.manifest.accuracy_bars || []);
+  }
 });
 
 init(true);
