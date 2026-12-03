@@ -1,24 +1,92 @@
 [
   {
+    "category": "fix",
+    "commit": "103c931",
+    "title": "Refuse compass_finish when resolved result is null or empty",
+    "summary": "Diagnosed the 3 compass_mcp false accepts on X2_lua54_php83_gap_days (cold) and X3_debian_11_12_gap_days (cold & warm): compass_finish accepted status=completed with result=None. Added an empty/null guard in CompassEngine._execute_terminal so it returns a recoverable refusal instead of terminating with answer=None. Verified with 93 compass tests + ruff.",
+    "metrics": [
+      {
+        "label": "Compass tests",
+        "value": "93 passed",
+        "tone": "ok"
+      },
+      {
+        "label": "Ruff",
+        "value": "clean",
+        "tone": "ok"
+      },
+      {
+        "label": "Target",
+        "value": "Eliminate X2/X3 FA",
+        "tone": "warm"
+      }
+    ],
+    "graphic": {
+      "type": "pass_bar",
+      "label": "Compass unit suite",
+      "passed": 93,
+      "total": 93
+    },
+    "timestamp": "2026-12-03T14:28:44Z"
+  },
+  {
     "timestamp": "2026-12-03T14:21:00Z",
     "category": "benchmark",
     "commit": "ecc7030",
     "title": "96-job mega_bench_v3_fresh complete after Anthropic effort forwarding fix",
     "summary": "Forwarding effort to Anthropic providers.complete() cut T1 atlas_direct cold median nearly in half (8.51s, 10/10 pass, 0 FA) and kept T1 warm at 0.39s (10/10, $0) and T2 compass at 100% (8/8 cold, 8/8 warm, 0.71s warm median, 0 FA). Remaining issues to fix next: compass_mcp X2/X3 returned answer=None (3 FA) and compass warm X6/X8 absence tasks missed plan cache.",
     "metrics": [
-      { "label": "T1 cold", "value": "8.51s (10/10)" },
-      { "label": "T1 warm", "value": "0.39s (10/10)", "tone": "warm" },
-      { "label": "T2 compass", "value": "16/16 (0 FA)", "tone": "ok" },
-      { "label": "T2 compass_mcp", "value": "13/16 (3 FA)", "tone": "warn" },
-      { "label": "Run cost", "value": "$2.28" }
+      {
+        "label": "T1 cold",
+        "value": "8.51s (10/10)"
+      },
+      {
+        "label": "T1 warm",
+        "value": "0.39s (10/10)",
+        "tone": "warm"
+      },
+      {
+        "label": "T2 compass",
+        "value": "16/16 (0 FA)",
+        "tone": "ok"
+      },
+      {
+        "label": "T2 compass_mcp",
+        "value": "13/16 (3 FA)",
+        "tone": "warn"
+      },
+      {
+        "label": "Run cost",
+        "value": "$2.28"
+      }
     ],
     "graphic": {
       "type": "bars",
       "items": [
-        { "label": "T1 warm", "value": 0.392, "display": "0.39s", "kind": "warm" },
-        { "label": "T2 warm", "value": 0.707, "display": "0.71s", "kind": "warm" },
-        { "label": "T1 cold", "value": 8.506, "display": "8.51s", "kind": "cold" },
-        { "label": "T2 cold", "value": 13.983, "display": "13.98s", "kind": "cold" }
+        {
+          "label": "T1 warm",
+          "value": 0.392,
+          "display": "0.39s",
+          "kind": "warm"
+        },
+        {
+          "label": "T2 warm",
+          "value": 0.707,
+          "display": "0.71s",
+          "kind": "warm"
+        },
+        {
+          "label": "T1 cold",
+          "value": 8.506,
+          "display": "8.51s",
+          "kind": "cold"
+        },
+        {
+          "label": "T2 cold",
+          "value": 13.983,
+          "display": "13.98s",
+          "kind": "cold"
+        }
       ]
     }
   },
@@ -27,10 +95,18 @@
     "category": "fix",
     "commit": "ecc7030",
     "title": "Forward effort parameter to Anthropic providers.complete()",
-    "summary": "Found that atlas/atlas/llm.py dropped the effort argument on anthropic:* calls, leaving Claude 5.5 on high thinking (1,000–1,600 output tokens / 4.5–9.4s per writer call). Fixed forwarding as anthropic:<model>@<effort> and added ATLAS_PLANNER_MODEL support in runners.py. 151 tests + ruff passing.",
+    "summary": "Found that atlas/atlas/llm.py dropped the effort argument on anthropic:* calls, leaving Claude 5.5 on high thinking (1,000\u20131,600 output tokens / 4.5\u20139.4s per writer call). Fixed forwarding as anthropic:<model>@<effort> and added ATLAS_PLANNER_MODEL support in runners.py. 151 tests + ruff passing.",
     "metrics": [
-      { "label": "Tests", "value": "151 passed", "tone": "ok" },
-      { "label": "Ruff", "value": "clean", "tone": "ok" }
+      {
+        "label": "Tests",
+        "value": "151 passed",
+        "tone": "ok"
+      },
+      {
+        "label": "Ruff",
+        "value": "clean",
+        "tone": "ok"
+      }
     ],
     "graphic": {
       "type": "pass_bar",

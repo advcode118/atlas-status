@@ -1,31 +1,101 @@
 {
-  "commit": "ecc7030",
-  "updated_at": "2026-12-03T14:25:00Z",
-  "active_focus": "Fixing compass_mcp X2/X3 answer=None false accepts and compass warm absence replay (X6/X8) on atlas/mega-bench.",
+  "commit": "103c931",
+  "updated_at": "2026-12-03T14:28:44Z",
+  "active_focus": "Ready for targeted live re-run of compass_mcp X2/X3 after finish null-result guard; dashboard live at advcode118.github.io/atlas-status.",
   "spend_summary": "mega_bench_v3_fresh (96 jobs): $2.28",
-  "hero_subtitle": "Median wall time (seconds) on mega_bench_v3_fresh (ecc7030) — sea-glass is first visit, orange is Atlas reuse.",
+  "hero_subtitle": "Median wall time (seconds) on mega_bench_v3_fresh (ecc7030) \u2014 sea-glass is first visit, orange is Atlas reuse.",
   "hero_bars": [
-    { "label": "T1 atlas_direct (warm)", "value": 0.392, "kind": "warm" },
-    { "label": "T2 compass (warm)", "value": 0.707, "kind": "warm" },
-    { "label": "T1 playwright_mcp (cold)", "value": 6.103, "kind": "cold" },
-    { "label": "T1 browser_use (cold)", "value": 6.328, "kind": "cold" },
-    { "label": "T2 browser_use (cold)", "value": 6.961, "kind": "cold" },
-    { "label": "T2 compass_mcp (warm)", "value": 8.258, "kind": "warm" },
-    { "label": "T1 atlas_direct (cold)", "value": 8.506, "kind": "cold" },
-    { "label": "T2 playwright_mcp (cold)", "value": 9.246, "kind": "cold" },
-    { "label": "T2 compass (cold)", "value": 13.983, "kind": "cold" },
-    { "label": "T2 compass_mcp (cold)", "value": 18.743, "kind": "cold" }
+    {
+      "label": "T1 atlas_direct (warm)",
+      "value": 0.392,
+      "kind": "warm"
+    },
+    {
+      "label": "T2 compass (warm)",
+      "value": 0.707,
+      "kind": "warm"
+    },
+    {
+      "label": "T1 playwright_mcp (cold)",
+      "value": 6.103,
+      "kind": "cold"
+    },
+    {
+      "label": "T1 browser_use (cold)",
+      "value": 6.328,
+      "kind": "cold"
+    },
+    {
+      "label": "T2 browser_use (cold)",
+      "value": 6.961,
+      "kind": "cold"
+    },
+    {
+      "label": "T2 compass_mcp (warm)",
+      "value": 8.258,
+      "kind": "warm"
+    },
+    {
+      "label": "T1 atlas_direct (cold)",
+      "value": 8.506,
+      "kind": "cold"
+    },
+    {
+      "label": "T2 playwright_mcp (cold)",
+      "value": 9.246,
+      "kind": "cold"
+    },
+    {
+      "label": "T2 compass (cold)",
+      "value": 13.983,
+      "kind": "cold"
+    },
+    {
+      "label": "T2 compass_mcp (cold)",
+      "value": 18.743,
+      "kind": "cold"
+    }
   ],
   "kpis": [
-    { "value": "0.39s", "label": "T1 Atlas warm median (0 calls, $0)", "source": "ecc7030 · 10/10 pass", "accent": "accent-warm" },
-    { "value": "0.71s", "label": "T2 Compass warm median", "source": "ecc7030 · 8/8 pass", "accent": "accent-warm" },
-    { "value": "100%", "label": "T1 Atlas direct pass (0 FA)", "source": "28/28 across all modes", "accent": "accent-ok" },
-    { "value": "100%", "label": "T2 Compass pass (0 FA)", "source": "16/16 cold + warm", "accent": "accent-ok" },
-    { "value": "8.51s", "label": "T1 Atlas cold median", "source": "down from ~17s pre-fix", "accent": "accent-cold" },
-    { "value": "13/16", "label": "T2 Compass MCP pass", "source": "X2/X3 answer=None next", "accent": "" }
+    {
+      "value": "0.39s",
+      "label": "T1 Atlas warm median (0 calls, $0)",
+      "source": "ecc7030 \u00b7 10/10 pass",
+      "accent": "accent-warm"
+    },
+    {
+      "value": "0.71s",
+      "label": "T2 Compass warm median",
+      "source": "ecc7030 \u00b7 8/8 pass",
+      "accent": "accent-warm"
+    },
+    {
+      "value": "100%",
+      "label": "T1 Atlas direct pass (0 FA)",
+      "source": "28/28 across all modes",
+      "accent": "accent-ok"
+    },
+    {
+      "value": "100%",
+      "label": "T2 Compass pass (0 FA)",
+      "source": "16/16 cold + warm",
+      "accent": "accent-ok"
+    },
+    {
+      "value": "8.51s",
+      "label": "T1 Atlas cold median",
+      "source": "down from ~17s pre-fix",
+      "accent": "accent-cold"
+    },
+    {
+      "value": "13/16",
+      "label": "T2 Compass MCP pass",
+      "source": "X2/X3 answer=None next",
+      "accent": ""
+    }
   ],
   "pages": [
     "data/updates-page-1.json"
   ],
-  "total_updates": 2
+  "total_updates": 3
 }
