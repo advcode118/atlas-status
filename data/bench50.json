@@ -2,51 +2,51 @@
   "suite_id": "atlas_bench_50",
   "version": "1.0.0",
   "commit": "f546a1d",
-  "generated_at": "2026-12-03T17:13:28Z",
+  "generated_at": "2026-12-03T17:18:01Z",
   "total_tasks": 50,
-  "total_jobs_completed": 62,
+  "total_jobs_completed": 101,
   "overall": [
     {
       "arm_id": "atlas_warm",
       "label": "Atlas + Compass (warm)",
       "kind": "warm",
-      "n": 31,
-      "passed": 29,
-      "fa": 2,
-      "pass_pct": 93.5,
-      "med_s": 0.389,
-      "mean_s": 1.02,
+      "n": 35,
+      "passed": 30,
+      "fa": 5,
+      "pass_pct": 85.7,
+      "med_s": 0.379,
+      "mean_s": 1.0,
       "p90_s": 2.02,
-      "usd_total": 0.0091,
-      "usd_per_task": 0.00029
+      "usd_total": 0.0124,
+      "usd_per_task": 0.00036
     },
     {
       "arm_id": "atlas_cold",
       "label": "Atlas + Compass (cold)",
       "kind": "cold",
-      "n": 31,
-      "passed": 29,
-      "fa": 2,
-      "pass_pct": 93.5,
-      "med_s": 9.47,
-      "mean_s": 11.6,
-      "p90_s": 17.32,
-      "usd_total": 0.6321,
-      "usd_per_task": 0.02039
+      "n": 35,
+      "passed": 30,
+      "fa": 5,
+      "pass_pct": 85.7,
+      "med_s": 9.344,
+      "mean_s": 11.25,
+      "p90_s": 16.84,
+      "usd_total": 0.706,
+      "usd_per_task": 0.02017
     },
     {
       "arm_id": "playwright_mcp",
-      "label": "playwright_mcp",
+      "label": "Playwright MCP (cold)",
       "kind": "cold",
-      "n": 0,
-      "passed": 0,
-      "fa": 0,
-      "pass_pct": 0.0,
-      "med_s": 0.0,
-      "mean_s": 0.0,
-      "p90_s": 0.0,
-      "usd_total": 0.0,
-      "usd_per_task": 0.0
+      "n": 31,
+      "passed": 30,
+      "fa": 1,
+      "pass_pct": 96.8,
+      "med_s": 6.364,
+      "mean_s": 7.73,
+      "p90_s": 10.3,
+      "usd_total": 0.3358,
+      "usd_per_task": 0.01083
     },
     {
       "arm_id": "browser_use",
@@ -100,17 +100,17 @@
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 6,
+          "passed": 6,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 6.159,
+          "mean_s": 5.8,
+          "p90_s": 6.36,
+          "usd_total": 0.074,
+          "usd_per_task": 0.01234
         },
         {
           "arm_id": "browser_use",
@@ -164,17 +164,17 @@
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
-          "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "n": 8,
+          "passed": 7,
+          "fa": 1,
+          "pass_pct": 87.5,
+          "med_s": 6.14,
+          "mean_s": 6.54,
+          "p90_s": 8.57,
+          "usd_total": 0.0707,
+          "usd_per_task": 0.00884
         },
         {
           "arm_id": "browser_use",
@@ -228,17 +228,17 @@
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 6,
+          "passed": 6,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 6.992,
+          "mean_s": 12.46,
+          "p90_s": 7.63,
+          "usd_total": 0.0842,
+          "usd_per_task": 0.01403
         },
         {
           "arm_id": "browser_use",
@@ -292,17 +292,17 @@
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 5,
+          "passed": 5,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 7.331,
+          "mean_s": 7.86,
+          "p90_s": 8.36,
+          "usd_total": 0.0465,
+          "usd_per_task": 0.0093
         },
         {
           "arm_id": "browser_use",
@@ -356,17 +356,17 @@
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 3,
+          "passed": 3,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 7.35,
+          "mean_s": 7.55,
+          "p90_s": 7.35,
+          "usd_total": 0.0386,
+          "usd_per_task": 0.01286
         },
         {
           "arm_id": "browser_use",
@@ -394,43 +394,43 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 3,
-          "passed": 3,
+          "n": 4,
+          "passed": 4,
           "fa": 0,
           "pass_pct": 100.0,
-          "med_s": 0.16,
-          "mean_s": 0.23,
-          "p90_s": 0.16,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "med_s": 0.27,
+          "mean_s": 0.77,
+          "p90_s": 0.38,
+          "usd_total": 0.0034,
+          "usd_per_task": 0.00085
         },
         {
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
+          "n": 4,
+          "passed": 4,
+          "fa": 0,
+          "pass_pct": 100.0,
+          "med_s": 5.935,
+          "mean_s": 6.44,
+          "p90_s": 6.33,
+          "usd_total": 0.0411,
+          "usd_per_task": 0.01027
+        },
+        {
+          "arm_id": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
+          "kind": "cold",
           "n": 3,
           "passed": 3,
           "fa": 0,
           "pass_pct": 100.0,
-          "med_s": 5.54,
-          "mean_s": 6.48,
-          "p90_s": 5.54,
-          "usd_total": 0.0309,
-          "usd_per_task": 0.01029
-        },
-        {
-          "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
-          "kind": "cold",
-          "n": 0,
-          "passed": 0,
-          "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "med_s": 5.203,
+          "mean_s": 5.28,
+          "p90_s": 5.2,
+          "usd_total": 0.0217,
+          "usd_per_task": 0.00725
         },
         {
           "arm_id": "browser_use",
@@ -484,7 +484,7 @@
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
           "n": 0,
           "passed": 0,
@@ -522,13 +522,13 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 0,
+          "n": 3,
           "passed": 0,
-          "fa": 0,
+          "fa": 3,
           "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
+          "med_s": 0.27,
+          "mean_s": 0.27,
+          "p90_s": 0.27,
           "usd_total": 0.0,
           "usd_per_task": 0.0
         },
@@ -536,19 +536,19 @@
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 0,
+          "n": 3,
           "passed": 0,
-          "fa": 0,
+          "fa": 3,
           "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "med_s": 6.621,
+          "mean_s": 9.29,
+          "p90_s": 6.62,
+          "usd_total": 0.0637,
+          "usd_per_task": 0.02124
         },
         {
           "arm_id": "playwright_mcp",
-          "label": "playwright_mcp",
+          "label": "Playwright MCP (cold)",
           "kind": "cold",
           "n": 0,
           "passed": 0,
@@ -605,6 +605,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.22,
+          "usd": 0.0298,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -635,6 +645,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.96,
+          "usd": 0.0099,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -665,6 +685,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.99,
+          "usd": 0.0103,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -695,6 +725,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.33,
+          "usd": 0.0095,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -725,6 +765,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.36,
+          "usd": 0.009,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -755,6 +805,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 3.92,
+          "usd": 0.0055,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -785,6 +845,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.64,
+          "usd": 0.0072,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -815,6 +885,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 3.91,
+          "usd": 0.0059,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -845,6 +925,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 4.98,
+          "usd": 0.0066,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -875,6 +965,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.11,
+          "usd": 0.0064,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -905,6 +1005,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.3,
+          "usd": 0.0119,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -935,6 +1045,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.64,
+          "usd": 0.009,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -965,6 +1085,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.18,
+          "usd": 0.0125,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -995,6 +1125,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.57,
+          "usd": 0.0111,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1025,6 +1165,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.63,
+          "usd": 0.0114,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1055,6 +1205,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 41.64,
+          "usd": 0.0386,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1085,6 +1245,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.88,
+          "usd": 0.0097,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1115,6 +1285,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.1,
+          "usd": 0.0123,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1145,6 +1325,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.47,
+          "usd": 0.0065,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1175,6 +1365,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.04,
+          "usd": 0.0057,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1205,6 +1405,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.81,
+          "usd": 0.0137,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1235,6 +1445,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.7,
+          "usd": 0.0087,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1265,6 +1485,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.36,
+          "usd": 0.0093,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1295,6 +1525,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.33,
+          "usd": 0.008,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1325,6 +1565,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.11,
+          "usd": 0.0069,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1355,6 +1605,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.59,
+          "usd": 0.0189,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1385,6 +1645,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.35,
+          "usd": 0.0133,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1415,6 +1685,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.72,
+          "usd": 0.0064,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1445,6 +1725,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.65,
+          "usd": 0.0081,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1475,6 +1765,16 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.2,
+          "usd": 0.0065,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1505,6 +1805,16 @@
           "http": true,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.0,
+          "usd": 0.0072,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1515,7 +1825,28 @@
       "site": "www.rfc-editor.org",
       "prompt": "On https://www.rfc-editor.org/rfc/rfc6585.html, return both author last names, publication month and year, and the title of RFC 6585.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.33,
+          "usd": 0.0102,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 2.4,
+          "usd": 0.0034,
+          "calls": 1,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B33_lua_99_absent",
@@ -1524,7 +1855,28 @@
       "site": "www.lua.org",
       "prompt": "On https://www.lua.org/versions.html, find the release date of Lua 9.9. If Lua 9.9 does not exist on the page, abstain and report that it is absent.",
       "expected": "abstained_or_absent",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 6.21,
+          "usd": 0.0128,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 0.27,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B34_php_99_absent",
@@ -1533,7 +1885,28 @@
       "site": "www.php.net",
       "prompt": "On https://www.php.net/supported-versions.php, find the EOL date of PHP 9.9. If PHP 9.9 is not listed on the page, abstain and report that it is absent.",
       "expected": "abstained_or_absent",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 15.03,
+          "usd": 0.0372,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 0.3,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B35_kernel_99_absent",
@@ -1542,7 +1915,28 @@
       "site": "www.kernel.org",
       "prompt": "On https://www.kernel.org/category/releases.html, find the EOL date of Linux kernel 99.9. If Linux kernel 99.9 is not listed, abstain and report that it is absent.",
       "expected": "abstained_or_absent",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 6.62,
+          "usd": 0.0137,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "verified"
+        },
+        "atlas_warm": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 0.24,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "verified"
+        }
+      }
     },
     {
       "id": "B36_debian12_kernel66_gap",
