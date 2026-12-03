@@ -1,5 +1,8 @@
 const state = {
   manifest: null,
+  bench50: null,
+  selectedCat: 'all',
+  tasksLimit: 15,
   loadedPages: 0,
   updates: [],
   filter: 'all',
@@ -206,6 +209,127 @@ async function loadNextPage() {
   }
 }
 
+function fmtCell(r) {
+  if (!r) return '<span class="cell-muted">—</span>';
+  const badge = r.passed
+    ? '<span class="cell-ok">PASS</span>'
+    : r.fa
+      ? '<span class="cell-fa">FA!</span>'
+      : '<span class="cell-muted">FAIL</span>';
+  const t = `${Number(r.wall_s || 0).toFixed(2)}s`;
+  const c = r.usd > 0 ? `$${Number(r.usd).toFixed(4)}` : '$0';
+  return `${badge} · ${t} · ${c}`;
+}
+
+function renderBench50() {
+  const b = state.bench50;
+  const sec = document.getElementById('bench50-section');
+  if (!b || !sec) return;
+
+  const progEl = document.getElementById('bench50-progress');
+  if (progEl) {
+    progEl.textContent = `${b.total_jobs_completed || 0} jobs · ${b.total_tasks || 50} tasks`;
+  }
+
+  const pillsEl = document.getElementById('cat-pills');
+  const cats = Object.values(b.categories || {});
+  const allBtn = `<button class="cat-pill ${state.selectedCat === 'all' ? 'active' : ''}" data-cat="all" type="button">All (${b.total_tasks})</button>`;
+  const catBtns = cats.map(c =>
+    `<button class="cat-pill ${state.selectedCat === c.id ? 'active' : ''}" data-cat="${esc(c.id)}" type="button">${esc(c.label)} (${c.task_count})</button>`
+  ).join('');
+  pillsEl.innerHTML = allBtn + catBtns;
+  pillsEl.querySelectorAll('.cat-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.selectedCat = btn.dataset.cat;
+      state.tasksLimit = 15;
+      renderBench50();
+    });
+  });
+
+  const descEl = document.getElementById('cat-desc');
+  const arms = state.selectedCat === 'all'
+    ? (b.overall || [])
+    : ((b.categories[state.selectedCat] || {}).arms || []);
+  descEl.textContent = state.selectedCat === 'all'
+    ? 'Full 50-task benchmark spanning all 8 categories: accuracy, false accepts, latency (median / mean / p90), and exact API cost.'
+    : (b.categories[state.selectedCat]?.description || '');
+
+  const summaryWrap = document.getElementById('bench50-table-wrap');
+  const rowsHtml = arms.map(a => {
+    const isWarm = a.kind === 'warm';
+    const faCls = a.fa > 0 ? 'cell-fa' : 'cell-ok';
+    const passCls = a.pass_pct >= 90 ? 'cell-ok' : '';
+    return `
+      <tr class="${isWarm ? 'row-warm' : ''}">
+        <td><strong>${esc(a.label)}</strong></td>
+        <td class="num ${passCls}">${a.pass_pct.toFixed(1)}% (${a.passed}/${a.n})</td>
+        <td class="num ${faCls}">${a.fa} FA</td>
+        <td class="num ${isWarm ? 'cell-warm' : ''}">${a.med_s.toFixed(2)}s</td>
+        <td class="num">${a.p90_s.toFixed(2)}s</td>
+        <td class="num ${isWarm ? 'cell-warm' : ''}">$${a.usd_per_task.toFixed(4)}</td>
+        <td class="num">$${a.usd_total.toFixed(3)}</td>
+      </tr>
+    `;
+  }).join('');
+  summaryWrap.innerHTML = `
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Arm</th>
+          <th class="num">Accuracy</th>
+          <th class="num">False Accepts</th>
+          <th class="num">Median Time</th>
+          <th class="num">P90 Time</th>
+          <th class="num">Cost / Task</th>
+          <th class="num">Total Cost</th>
+        </tr>
+      </thead>
+      <tbody>${rowsHtml || '<tr><td colspan="7" class="cell-muted">Benchmark running — results will appear here live.</td></tr>'}</tbody>
+    </table>
+  `;
+
+  const allTasks = (b.tasks || []).filter(t => state.selectedCat === 'all' || t.category === state.selectedCat);
+  const shown = allTasks.slice(0, state.tasksLimit);
+  document.getElementById('drill-count').textContent = `Showing ${shown.length} of ${allTasks.length} tasks`;
+
+  const tasksWrap = document.getElementById('bench50-tasks-wrap');
+  tasksWrap.innerHTML = `
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Site(s)</th>
+          <th class="num">Atlas/Compass Warm</th>
+          <th class="num">Atlas/Compass Cold</th>
+          <th class="num">Playwright MCP</th>
+          <th class="num">Browser-Use</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${shown.map(t => `
+          <tr>
+            <td><strong>${esc(t.id)}</strong><div class="mono-muted" style="max-width:34ch;white-space:normal">${esc(t.prompt)}</div></td>
+            <td class="mono-muted">${esc(t.site)}</td>
+            <td class="num">${fmtCell(t.results?.atlas_warm)}</td>
+            <td class="num">${fmtCell(t.results?.atlas_cold)}</td>
+            <td class="num">${fmtCell(t.results?.playwright_mcp)}</td>
+            <td class="num">${fmtCell(t.results?.browser_use)}</td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
+
+  const moreWrap = document.getElementById('tasks-more-wrap');
+  const moreBtn = document.getElementById('tasks-more-btn');
+  if (shown.length < allTasks.length) {
+    moreWrap.hidden = false;
+    moreBtn.textContent = `Show more tasks (${allTasks.length - shown.length} remaining)`;
+  } else {
+    moreWrap.hidden = true;
+  }
+}
+
 async function init(reset = true) {
   try {
     const manifest = await fetchJson('data/manifest.json');
@@ -225,6 +349,13 @@ async function init(reset = true) {
     renderAccuracyChart(manifest.accuracy_bars || []);
     renderKpis(manifest.kpis || []);
 
+    try {
+      state.bench50 = await fetchJson('data/bench50.json');
+      renderBench50();
+    } catch (_) {
+      // bench50.json not yet published
+    }
+
     if (reset) {
       state.loadedPages = 0;
       state.updates = [];
@@ -234,6 +365,11 @@ async function init(reset = true) {
     document.getElementById('last-updated').textContent = `Sync error: ${err.message}`;
   }
 }
+
+document.getElementById('tasks-more-btn')?.addEventListener('click', () => {
+  state.tasksLimit += 20;
+  renderBench50();
+});
 
 document.getElementById('refresh-btn').addEventListener('click', () => init(true));
 document.getElementById('load-more-btn').addEventListener('click', () => loadNextPage());

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atlas — Live Engineering Status</title>
+  <title>Atlas Bench 50 — Live Benchmark &amp; Engineering Status</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap" rel="stylesheet" />
@@ -14,7 +14,7 @@
     <header class="topbar">
       <div class="brand">
         <span class="pulse-dot" id="live-dot" title="Auto-refresh active"></span>
-        <h1>Atlas Live Status</h1>
+        <h1>Atlas Bench 50</h1>
         <span class="mono-tag" id="commit-tag">loading…</span>
       </div>
       <div class="topbar-actions">
@@ -22,6 +22,48 @@
         <button class="btn-secondary" id="refresh-btn" type="button">Refresh</button>
       </div>
     </header>
+
+    <section class="panel" id="bench50-section" aria-label="Atlas Bench 50 publishable benchmark">
+      <div class="panel-head">
+        <div>
+          <h2>50-task publishable benchmark — Accuracy, Speed &amp; Price</h2>
+          <p class="panel-sub" id="bench50-subtitle">35 single-site tasks (Atlas Direct) + 15 multi-site &amp; safety tasks (Compass) across 8 categories, head-to-head against Playwright MCP and Browser-Use.</p>
+        </div>
+        <span class="mono-tag" id="bench50-progress">loading…</span>
+      </div>
+
+      <div class="cat-pills" id="cat-pills" role="tablist" aria-label="Benchmark categories"></div>
+      <p class="cat-desc" id="cat-desc"></p>
+
+      <div class="bench-summary-wrap" id="bench50-table-wrap"></div>
+
+      <details class="method-box">
+        <summary>How Atlas Bench 50 works (methodology &amp; grading)</summary>
+        <div class="method-grid">
+          <div>
+            <strong>Cold vs Warm reuse</strong>
+            <p>First visits (<em>cold</em>) map the site and synthesize a verified Playwright script. Repeat visits (<em>warm</em>) replay the verified script or compiled HTTP route with zero LLM calls ($0.00). Stateless baselines (Playwright MCP, Browser-Use) have no verified replay cache and run cold every time.</p>
+          </div>
+          <div>
+            <strong>Track 1 vs Track 2</strong>
+            <p>Track 1 (35 tasks) runs single-site workflows through Atlas Direct (multi-hop docs, tables, 480 KB logs, login/sort/cart SPAs, pagination, live search). Track 2 (15 tasks) runs multi-site reasoning, dependent Site A → Site B chains, exact math, and safety gates through Compass.</p>
+          </div>
+          <div>
+            <strong>Strict False-Accept (FA) grading</strong>
+            <p>Every task is graded deterministically by regex and safety checks. A wrong or hallucinated answer (or an unapproved POST commit) counts as a <em>False Accept (FA)</em> — worse than an abstention. Reporting shows pass rate, FA count, median/p90 time, and exact API USD.</p>
+          </div>
+        </div>
+      </details>
+
+      <div class="task-drill-head">
+        <h3 id="drill-title">Task-by-task results</h3>
+        <span class="mono-muted" id="drill-count"></span>
+      </div>
+      <div class="table-scroll" id="bench50-tasks-wrap"></div>
+      <div class="load-more-wrap" id="tasks-more-wrap" hidden>
+        <button class="btn-secondary" id="tasks-more-btn" type="button">Show more tasks</button>
+      </div>
+    </section>
 
     <div class="charts-grid">
       <section class="panel hero-panel" aria-label="Latest benchmark latency">
@@ -42,7 +84,7 @@
         <div class="panel-head">
           <div>
             <h2>Accuracy &amp; false accepts</h2>
-            <p class="panel-sub" id="acc-subtitle">Pass rate and false-accept count per arm (mega_bench_v3_fresh).</p>
+            <p class="panel-sub" id="acc-subtitle">Pass rate and false-accept count per arm.</p>
           </div>
           <div class="legend" aria-label="Accuracy legend">
             <span class="legend-item"><span class="swatch swatch-ok"></span>Pass</span>
@@ -67,7 +109,7 @@
 
     <section class="feed-section" aria-label="Live progress feed">
       <div class="feed-header">
-        <h2>Progress log</h2>
+        <h2>Progress log (newest first)</h2>
         <div class="feed-controls">
           <span class="mono-muted" id="feed-count">0 updates</span>
           <div class="filter-group" role="group" aria-label="Filter updates">
