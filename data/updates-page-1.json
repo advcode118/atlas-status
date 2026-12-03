@@ -1,6 +1,36 @@
 [
   {
     "category": "fix",
+    "commit": "d1b01b3",
+    "title": "Eliminated all 3 compass_mcp false accepts on X2 & X3 (now 4/4 PASS, 0 FA)",
+    "summary": "Fixed two root causes: (1) runners.py stop_on_tools backstop was exiting the MCP loop on recoverable compass_finish refusals (terminal=False, status='refused', ok=True) and laundering them into status='completed', answer=None; (2) compute.py date_iso() failed on English ordinal dates like 'August 14th, 2021' on Debian release pages, pushing the host model to pass ungrounded literals. Live targeted verification: X2 cold+warm PASS (warm 3.97s, 1 call, $0.0028, plan_hit=True), X3 cold+warm PASS (warm 1 call, $0.0026, HTTP replay, 0 FA).",
+    "metrics": [
+      {
+        "label": "X2/X3 pass",
+        "value": "4/4 (0 FA)",
+        "tone": "ok"
+      },
+      {
+        "label": "X2 warm",
+        "value": "3.97s ($0.0028)",
+        "tone": "warm"
+      },
+      {
+        "label": "X3 warm",
+        "value": "1 call ($0.0026)",
+        "tone": "warm"
+      }
+    ],
+    "graphic": {
+      "type": "pass_bar",
+      "label": "Targeted X2 + X3 (cold & warm)",
+      "passed": 4,
+      "total": 4
+    },
+    "timestamp": "2026-12-03T15:03:48Z"
+  },
+  {
+    "category": "fix",
     "commit": "103c931",
     "title": "Refuse compass_finish when resolved result is null or empty",
     "summary": "Diagnosed the 3 compass_mcp false accepts on X2_lua54_php83_gap_days (cold) and X3_debian_11_12_gap_days (cold & warm): compass_finish accepted status=completed with result=None. Added an empty/null guard in CompassEngine._execute_terminal so it returns a recoverable refusal instead of terminating with answer=None. Verified with 93 compass tests + ruff.",

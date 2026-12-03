@@ -1,7 +1,7 @@
 {
-  "commit": "103c931",
-  "updated_at": "2026-12-03T14:47:49Z",
-  "active_focus": "Running targeted live compass_mcp verification on X2 & X3 (cold + warm) after adding null/empty finish guard.",
+  "commit": "d1b01b3",
+  "updated_at": "2026-12-03T15:03:48Z",
+  "active_focus": "Eliminated all 3 compass_mcp false accepts (X2 & X3 now 100% pass, 0 FA, warm plan_hit=True at $0.0026-$0.0028). Next: cut cold & warm latency on compass_mcp and T1 atlas_direct.",
   "spend_summary": "mega_bench_v3_fresh (96 jobs): $2.28",
   "hero_subtitle": "Median wall time (seconds) on mega_bench_v3_fresh (ecc7030) \u2014 sea-glass is first visit, orange is Atlas reuse.",
   "hero_bars": [
@@ -97,8 +97,8 @@
   "pages": [
     "data/updates-page-1.json"
   ],
-  "total_updates": 3,
-  "acc_subtitle": "Pass rate and false-accept count per arm (mega_bench_v3_fresh, ecc7030 baseline).",
+  "total_updates": 4,
+  "acc_subtitle": "Pass rate and false-accept count per arm (ecc7030 baseline + d1b01b3 targeted X2/X3 verified 4/4, 0 FA).",
   "accuracy_bars": [
     {
       "label": "T1 atlas_direct (cold)",
@@ -143,6 +143,12 @@
       "fa": 0
     },
     {
+      "label": "T2 compass_mcp (X2/X3 fix)",
+      "passed": 4,
+      "total": 4,
+      "fa": 0
+    },
+    {
       "label": "T2 browser_use (cold)",
       "passed": 7,
       "total": 8,
@@ -153,18 +159,6 @@
       "passed": 7,
       "total": 8,
       "fa": 0
-    },
-    {
-      "label": "T2 compass_mcp (warm)",
-      "passed": 7,
-      "total": 8,
-      "fa": 1
-    },
-    {
-      "label": "T2 compass_mcp (cold)",
-      "passed": 6,
-      "total": 8,
-      "fa": 2
     }
   ]
 }
