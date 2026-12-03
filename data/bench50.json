@@ -2,65 +2,65 @@
   "suite_id": "atlas_bench_50",
   "version": "1.0.0",
   "commit": "f546a1d",
-  "generated_at": "2026-12-03T17:18:01Z",
+  "generated_at": "2026-12-03T17:22:35Z",
   "total_tasks": 50,
-  "total_jobs_completed": 101,
+  "total_jobs_completed": 144,
   "overall": [
     {
       "arm_id": "atlas_warm",
       "label": "Atlas + Compass (warm)",
       "kind": "warm",
-      "n": 35,
-      "passed": 30,
+      "n": 37,
+      "passed": 32,
       "fa": 5,
-      "pass_pct": 85.7,
+      "pass_pct": 86.5,
       "med_s": 0.379,
-      "mean_s": 1.0,
+      "mean_s": 0.97,
       "p90_s": 2.02,
       "usd_total": 0.0124,
-      "usd_per_task": 0.00036
+      "usd_per_task": 0.00034
     },
     {
       "arm_id": "atlas_cold",
       "label": "Atlas + Compass (cold)",
       "kind": "cold",
-      "n": 35,
-      "passed": 30,
+      "n": 37,
+      "passed": 32,
       "fa": 5,
-      "pass_pct": 85.7,
-      "med_s": 9.344,
+      "pass_pct": 86.5,
+      "med_s": 9.47,
       "mean_s": 11.25,
       "p90_s": 16.84,
-      "usd_total": 0.706,
-      "usd_per_task": 0.02017
+      "usd_total": 0.7871,
+      "usd_per_task": 0.02127
     },
     {
       "arm_id": "playwright_mcp",
       "label": "Playwright MCP (cold)",
       "kind": "cold",
-      "n": 31,
-      "passed": 30,
-      "fa": 1,
-      "pass_pct": 96.8,
-      "med_s": 6.364,
-      "mean_s": 7.73,
-      "p90_s": 10.3,
-      "usd_total": 0.3358,
-      "usd_per_task": 0.01083
+      "n": 35,
+      "passed": 31,
+      "fa": 4,
+      "pass_pct": 88.6,
+      "med_s": 6.333,
+      "mean_s": 7.54,
+      "p90_s": 8.57,
+      "usd_total": 0.3846,
+      "usd_per_task": 0.01099
     },
     {
       "arm_id": "browser_use",
-      "label": "browser_use",
+      "label": "Browser-Use (cold)",
       "kind": "cold",
-      "n": 0,
-      "passed": 0,
-      "fa": 0,
-      "pass_pct": 0.0,
-      "med_s": 0.0,
-      "mean_s": 0.0,
-      "p90_s": 0.0,
-      "usd_total": 0.0,
-      "usd_per_task": 0.0
+      "n": 35,
+      "passed": 31,
+      "fa": 4,
+      "pass_pct": 88.6,
+      "med_s": 5.644,
+      "mean_s": 6.19,
+      "p90_s": 8.27,
+      "usd_total": 0.2102,
+      "usd_per_task": 0.006
     }
   ],
   "categories": {
@@ -114,17 +114,17 @@
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 6,
+          "passed": 6,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 5.469,
+          "mean_s": 5.88,
+          "p90_s": 6.79,
+          "usd_total": 0.0399,
+          "usd_per_task": 0.00664
         }
       ]
     },
@@ -178,17 +178,17 @@
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
-          "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "n": 8,
+          "passed": 7,
+          "fa": 1,
+          "pass_pct": 87.5,
+          "med_s": 6.172,
+          "mean_s": 6.2,
+          "p90_s": 7.53,
+          "usd_total": 0.0473,
+          "usd_per_task": 0.00591
         }
       ]
     },
@@ -242,17 +242,17 @@
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 6,
+          "passed": 6,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 7.553,
+          "mean_s": 8.13,
+          "p90_s": 11.11,
+          "usd_total": 0.0436,
+          "usd_per_task": 0.00726
         }
       ]
     },
@@ -306,17 +306,17 @@
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 5,
+          "passed": 5,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 4.734,
+          "mean_s": 5.07,
+          "p90_s": 5.02,
+          "usd_total": 0.0235,
+          "usd_per_task": 0.00469
         }
       ]
     },
@@ -370,17 +370,17 @@
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 3,
+          "passed": 3,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 8.547,
+          "mean_s": 7.7,
+          "p90_s": 8.55,
+          "usd_total": 0.0167,
+          "usd_per_task": 0.00557
         }
       ]
     },
@@ -422,29 +422,29 @@
           "arm_id": "playwright_mcp",
           "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 3,
-          "passed": 3,
+          "n": 4,
+          "passed": 4,
           "fa": 0,
           "pass_pct": 100.0,
-          "med_s": 5.203,
+          "med_s": 5.236,
           "mean_s": 5.28,
-          "p90_s": 5.2,
-          "usd_total": 0.0217,
-          "usd_per_task": 0.00725
+          "p90_s": 5.27,
+          "usd_total": 0.0311,
+          "usd_per_task": 0.00779
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 4,
+          "passed": 4,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 4.436,
+          "mean_s": 4.46,
+          "p90_s": 4.46,
+          "usd_total": 0.0188,
+          "usd_per_task": 0.00469
         }
       ]
     },
@@ -458,13 +458,13 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 0,
-          "passed": 0,
+          "n": 2,
+          "passed": 2,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
+          "pass_pct": 100.0,
+          "med_s": 0.511,
+          "mean_s": 0.51,
+          "p90_s": 0.34,
           "usd_total": 0.0,
           "usd_per_task": 0.0
         },
@@ -472,15 +472,15 @@
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 2,
+          "passed": 2,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 11.176,
+          "mean_s": 11.18,
+          "p90_s": 10.2,
+          "usd_total": 0.0811,
+          "usd_per_task": 0.04053
         },
         {
           "arm_id": "playwright_mcp",
@@ -498,7 +498,7 @@
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
           "n": 0,
           "passed": 0,
@@ -550,29 +550,29 @@
           "arm_id": "playwright_mcp",
           "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
+          "n": 3,
           "passed": 0,
-          "fa": 0,
+          "fa": 3,
           "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "med_s": 5.537,
+          "mean_s": 6.26,
+          "p90_s": 5.54,
+          "usd_total": 0.0394,
+          "usd_per_task": 0.01314
         },
         {
           "arm_id": "browser_use",
-          "label": "browser_use",
+          "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
+          "n": 3,
           "passed": 0,
-          "fa": 0,
+          "fa": 3,
           "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "med_s": 5.109,
+          "mean_s": 5.6,
+          "p90_s": 5.11,
+          "usd_total": 0.0205,
+          "usd_per_task": 0.00684
         }
       ]
     }
@@ -612,6 +612,16 @@
           "wall_s": 7.22,
           "usd": 0.0298,
           "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.27,
+          "usd": 0.013,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -655,6 +665,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.63,
+          "usd": 0.0052,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -692,6 +712,16 @@
           "wall_s": 5.99,
           "usd": 0.0103,
           "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.66,
+          "usd": 0.0052,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -735,6 +765,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.29,
+          "usd": 0.0048,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -772,6 +812,16 @@
           "wall_s": 6.36,
           "usd": 0.009,
           "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.79,
+          "usd": 0.0059,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -815,6 +865,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.64,
+          "usd": 0.0058,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -855,6 +915,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.04,
+          "usd": 0.0057,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -891,6 +961,16 @@
           "fa": false,
           "wall_s": 3.91,
           "usd": 0.0059,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.64,
+          "usd": 0.005,
           "calls": 2,
           "http": false,
           "cache": false,
@@ -935,6 +1015,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 4.82,
+          "usd": 0.0057,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -972,6 +1062,16 @@
           "wall_s": 5.11,
           "usd": 0.0064,
           "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.53,
+          "usd": 0.0038,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1015,6 +1115,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.3,
+          "usd": 0.0049,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1052,6 +1162,16 @@
           "wall_s": 6.64,
           "usd": 0.009,
           "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.18,
+          "usd": 0.008,
+          "calls": 4,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1095,6 +1215,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.53,
+          "usd": 0.0068,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1135,6 +1265,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.55,
+          "usd": 0.0073,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1171,6 +1311,16 @@
           "fa": false,
           "wall_s": 7.63,
           "usd": 0.0114,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.3,
+          "usd": 0.0122,
           "calls": 3,
           "http": false,
           "cache": false,
@@ -1215,6 +1365,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.11,
+          "usd": 0.0123,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1252,6 +1412,16 @@
           "wall_s": 6.88,
           "usd": 0.0097,
           "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.53,
+          "usd": 0.0055,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1295,6 +1465,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.58,
+          "usd": 0.0048,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1331,6 +1511,16 @@
           "fa": false,
           "wall_s": 5.47,
           "usd": 0.0065,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.04,
+          "usd": 0.0043,
           "calls": 2,
           "http": false,
           "cache": false,
@@ -1375,6 +1565,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.22,
+          "usd": 0.0045,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1412,6 +1612,16 @@
           "wall_s": 11.81,
           "usd": 0.0137,
           "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.73,
+          "usd": 0.0047,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1455,6 +1665,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.02,
+          "usd": 0.0045,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1492,6 +1712,16 @@
           "wall_s": 8.36,
           "usd": 0.0093,
           "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.66,
+          "usd": 0.0043,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1535,6 +1765,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.64,
+          "usd": 0.0041,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1571,6 +1811,16 @@
           "fa": false,
           "wall_s": 5.11,
           "usd": 0.0069,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.3,
+          "usd": 0.0058,
           "calls": 2,
           "http": false,
           "cache": false,
@@ -1615,6 +1865,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.77,
+          "usd": 0.0062,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1652,6 +1912,16 @@
           "wall_s": 7.35,
           "usd": 0.0133,
           "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.55,
+          "usd": 0.0064,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1695,6 +1965,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.8,
+          "usd": 0.0041,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1732,6 +2012,16 @@
           "wall_s": 5.65,
           "usd": 0.0081,
           "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.0,
+          "usd": 0.0042,
+          "calls": 2,
           "http": false,
           "cache": false,
           "status": "completed"
@@ -1775,6 +2065,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 3.96,
+          "usd": 0.0034,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1815,6 +2115,16 @@
           "http": false,
           "cache": false,
           "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.41,
+          "usd": 0.0053,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1845,6 +2155,26 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.27,
+          "usd": 0.0094,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 4.46,
+          "usd": 0.0058,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1875,6 +2205,26 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 5.54,
+          "usd": 0.0105,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 4.89,
+          "usd": 0.0051,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1905,6 +2255,26 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 7.83,
+          "usd": 0.0108,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 5.11,
+          "usd": 0.0055,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1935,6 +2305,26 @@
           "http": false,
           "cache": true,
           "status": "verified"
+        },
+        "playwright_mcp": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 5.41,
+          "usd": 0.0181,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": false,
+          "fa": true,
+          "wall_s": 6.79,
+          "usd": 0.0099,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -1945,7 +2335,28 @@
       "site": "www.debian.org, www.kernel.org",
       "prompt": "Find the initial release date of Debian 12 (bookworm) on https://www.debian.org/releases/bookworm/ and the release date of Linux kernel 6.6 on https://www.kernel.org/category/relea",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.2,
+          "usd": 0.0483,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.34,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B37_lua54_php83_gap",
@@ -1954,7 +2365,28 @@
       "site": "www.lua.org, www.php.net",
       "prompt": "Find the initial release date of Lua 5.4 on https://www.lua.org/versions.html and the initial release date of PHP 8.3 on https://www.php.net/supported-versions.php. Return both dat",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.15,
+          "usd": 0.0327,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.69,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B38_debian11_12_gap",
