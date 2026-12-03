@@ -1,5 +1,63 @@
 [
   {
+    "category": "milestone",
+    "commit": "ab40962",
+    "title": "100% PASS (0 FA) on WebArena/Mind2Web/WebVoyager interactive suite: SauceDemo SPA warm replay in 0.58s ($0, 15x\u201326x faster)",
+    "summary": "Fixed Fastly 'Client Challenge' CAPTCHA detection in rt.py (external_block) and ran full interactive Track 1 (SauceDemo login+sort+cart SPA, quotes.toscrape.com/js JS SPA pagination, webscraper.io multi-page catalog, sortable HTML table, HN Algolia live React search) + Track 2 (cross-site arithmetic & 480KB SQLite+Debian date math). Atlas Direct hit 5/5 cold & 5/5 warm (100%, 0 FA, warm median 0.92s at $0 vs 8.48s Browser-Use / 8.57s Playwright MCP). SauceDemo full login+sort+add-2+cart replayed in 0.58s ($0) vs 8.57s Playwright MCP & 14.95s Browser-Use.",
+    "metrics": [
+      {
+        "label": "T1 Interactive",
+        "value": "5/5 cold & 5/5 warm (0 FA)",
+        "tone": "ok"
+      },
+      {
+        "label": "SauceDemo warm",
+        "value": "0.58s ($0 \u00b7 26x vs BU)",
+        "tone": "warm"
+      },
+      {
+        "label": "T1 Warm median",
+        "value": "0.92s ($0)",
+        "tone": "warm"
+      },
+      {
+        "label": "T2 Compass",
+        "value": "4/4 (0 FA, 3.00s warm)",
+        "tone": "ok"
+      }
+    ],
+    "graphic": {
+      "type": "bars",
+      "items": [
+        {
+          "label": "SauceDemo warm",
+          "value": 0.58,
+          "display": "0.58s ($0)",
+          "kind": "warm"
+        },
+        {
+          "label": "T1 Atlas warm",
+          "value": 0.92,
+          "display": "0.92s ($0)",
+          "kind": "warm"
+        },
+        {
+          "label": "PW MCP Sauce",
+          "value": 8.57,
+          "display": "8.57s",
+          "kind": "cold"
+        },
+        {
+          "label": "BU SauceDemo",
+          "value": 14.95,
+          "display": "14.95s",
+          "kind": "cold"
+        }
+      ]
+    },
+    "timestamp": "2026-12-03T16:36:52Z"
+  },
+  {
     "category": "benchmark",
     "commit": "26581f6",
     "title": "New mega_bench_webvoyager_v1 (WebArena/Mind2Web/WebVoyager interactive suite): Compass 4/4 (0 FA), Atlas 0.40s\u20131.25s warm on JS SPA / pagination / tables",

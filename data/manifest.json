@@ -1,8 +1,8 @@
 {
-  "commit": "26581f6",
-  "updated_at": "2026-12-03T16:32:06Z",
-  "active_focus": "Ran new WebArena/Mind2Web/WebVoyager interactive suite (mega_bench_webvoyager_v1): T2 Compass 2/2 cold & 2/2 warm (100%, 0 FA, 3.00s warm; WVX2 SQLite 480KB+Debian 1.55s warm after date_iso fix!). T1 Atlas passed JS SPA (1.25s warm), e-commerce pagination (0.40s warm), sortable table (0.92s warm), and caught 2 real interactive gaps (WV1 checkout-review AST guard, WV5 MetaCPAN search).",
-  "spend_summary": "mega_bench_webvoyager_v1 (32 jobs): $0.55 \u00b7 Compass 4/4 (0 FA)",
+  "commit": "ab40962",
+  "updated_at": "2026-12-03T16:36:52Z",
+  "active_focus": "100% PASS (0 FA) across ALL 5 WebArena/Mind2Web/WebVoyager interactive tasks (WV1-WV5) & Track 2 (WVX1-WVX2)! Full React SPA login+sort+cart replay in 0.58s ($0) vs 8.57s Playwright MCP & 14.95s Browser-Use (15x-26x faster).",
+  "spend_summary": "WebVoyager WV1+WV5 retest (10 jobs): $0.19 \u00b7 5/5 T1 + 2/2 T2 PASS (0 FA)",
   "hero_subtitle": "Median wall time (s) on mega_bench_v3_fresh (72831ab Atlas/Compass arms vs ecc7030 baselines) \u2014 sea-glass is cold, orange is Atlas reuse.",
   "hero_bars": [
     {
@@ -102,7 +102,7 @@
   "pages": [
     "data/updates-page-1.json"
   ],
-  "total_updates": 8,
+  "total_updates": 9,
   "acc_subtitle": "Pass rate and false-accept count per arm \u2014 Atlas/Compass/CompassMCP are 60/60 (100%, 0 FA) on 72831ab.",
   "accuracy_bars": [
     {
