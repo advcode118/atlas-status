@@ -1,8 +1,8 @@
 {
-  "commit": "72831ab",
-  "updated_at": "2026-12-03T15:45:12Z",
-  "active_focus": "MILESTONE: 60/60 (100.0% pass, 0 FA) across ALL Atlas, Compass, and CompassMCP arms on mega_bench_v3_fresh! T1 warm 0.35s ($0), T2 compass warm 0.68s, T2 compass cold 11.27s, T2 compass_mcp 16/16 (100%, 0 FA, warm 4.21s). Total cost $1.59.",
-  "spend_summary": "72831ab (60 jobs): $1.59 \u00b7 60/60 PASS \u00b7 0 FA",
+  "commit": "3f0b2cd",
+  "updated_at": "2026-12-03T16:16:28Z",
+  "active_focus": "Ran new mega_bench_hard_v1 head-to-head across all 5 arms (multi-hop docs, 480KB log, dependent Site A->Site B chain, 3-site ordering & partial-absence trap). Atlas T1: 12/12 (100%, 0 FA, 0.28s warm vs 6.5s baselines). Track 2: BOTH playwright_mcp and browser_use hallucinated (FA) on 3-site partial absence (HX4), while Compass & CompassMCP had 0 FA and hit 0.95s-4.50s warm replay.",
+  "spend_summary": "mega_bench_hard_v1 T2 (24 jobs): $2.29 \u00b7 0 FA on Compass/MCP",
   "hero_subtitle": "Median wall time (s) on mega_bench_v3_fresh (72831ab Atlas/Compass arms vs ecc7030 baselines) \u2014 sea-glass is cold, orange is Atlas reuse.",
   "hero_bars": [
     {
@@ -102,7 +102,7 @@
   "pages": [
     "data/updates-page-1.json"
   ],
-  "total_updates": 6,
+  "total_updates": 7,
   "acc_subtitle": "Pass rate and false-accept count per arm \u2014 Atlas/Compass/CompassMCP are 60/60 (100%, 0 FA) on 72831ab.",
   "accuracy_bars": [
     {

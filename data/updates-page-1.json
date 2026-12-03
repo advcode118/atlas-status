@@ -1,5 +1,74 @@
 [
   {
+    "category": "benchmark",
+    "commit": "3f0b2cd",
+    "title": "New mega_bench_hard_v1 head-to-head: Atlas T1 12/12 (0.28s warm), 0 FA on Compass/MCP vs FA on Playwright MCP & Browser-Use",
+    "summary": "Built and ran pre-registered mega_bench_hard_v1 (multi-hop root->docs navigation, 480KB SQLite release log, dependent IANA->RFC7725 cross-site chain, 3-site ordering+span math, 3-site partial-absence trap). Track 1: atlas_direct 12/12 (100%, 0 FA), warm median 0.28s ($0) vs playwright_mcp 6.69s & browser_use 6.49s; shape variants 2/2 in 1.89s-2.59s. Track 2: BOTH playwright_mcp (3/4, 1 FA) and browser_use (3/4, 1 FA) hallucinated on HX4 partial absence; Compass (0 FA, HX1 warm 0.95s $0) and CompassMCP (3/4 cold & warm, 0 FA, HX1 warm 3.12s, HX2 3-site warm 4.50s $0.0036) had zero false accepts. Next: fix HX3 480KB SQLite abstention.",
+    "metrics": [
+      {
+        "label": "T1 Atlas hard",
+        "value": "12/12 (0.28s warm)",
+        "tone": "warm"
+      },
+      {
+        "label": "T2 Compass/MCP FA",
+        "value": "0 FA",
+        "tone": "ok"
+      },
+      {
+        "label": "T2 Baselines FA",
+        "value": "1 FA each (HX4)",
+        "tone": "warn"
+      },
+      {
+        "label": "HX1 chain warm",
+        "value": "0.95s / 3.12s",
+        "tone": "warm"
+      },
+      {
+        "label": "HX2 3-site warm",
+        "value": "4.50s ($0.0036)",
+        "tone": "warm"
+      }
+    ],
+    "graphic": {
+      "type": "bars",
+      "items": [
+        {
+          "label": "T1 Atlas warm",
+          "value": 0.28,
+          "display": "0.28s",
+          "kind": "warm"
+        },
+        {
+          "label": "HX1 Comp warm",
+          "value": 0.95,
+          "display": "0.95s",
+          "kind": "warm"
+        },
+        {
+          "label": "HX2 MCP warm",
+          "value": 4.5,
+          "display": "4.50s",
+          "kind": "warm"
+        },
+        {
+          "label": "T2 BU cold",
+          "value": 9.28,
+          "display": "9.28s (1 FA)",
+          "kind": "cold"
+        },
+        {
+          "label": "T2 PW cold",
+          "value": 14.27,
+          "display": "14.27s (1 FA)",
+          "kind": "cold"
+        }
+      ]
+    },
+    "timestamp": "2026-12-03T16:16:28Z"
+  },
+  {
     "category": "milestone",
     "commit": "72831ab",
     "title": "60/60 (100% pass, 0 FA) across every Atlas, Compass & CompassMCP arm on mega_bench_v3_fresh",
