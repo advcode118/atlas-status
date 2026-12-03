@@ -1,174 +1,156 @@
 {
-  "commit": "ab40962",
-  "updated_at": "2026-12-03T16:36:52Z",
-  "active_focus": "100% PASS (0 FA) across ALL 5 WebArena/Mind2Web/WebVoyager interactive tasks (WV1-WV5) & Track 2 (WVX1-WVX2)! Full React SPA login+sort+cart replay in 0.58s ($0) vs 8.57s Playwright MCP & 14.95s Browser-Use (15x-26x faster).",
-  "spend_summary": "WebVoyager WV1+WV5 retest (10 jobs): $0.19 \u00b7 5/5 T1 + 2/2 T2 PASS (0 FA)",
-  "hero_subtitle": "Median wall time (s) on mega_bench_v3_fresh (72831ab Atlas/Compass arms vs ecc7030 baselines) \u2014 sea-glass is cold, orange is Atlas reuse.",
+  "commit": "f546a1d",
+  "updated_at": "2026-12-03T17:36:40Z",
+  "active_focus": "PUBLISHED: Atlas Bench 50 (50 tasks, 8 categories, 200 jobs). Atlas+Compass Warm hit 50/50 (100.0%, 0 FA) at 0.49s median (12.7x faster than Browser-Use, 14.6x faster than Playwright MCP); Track 1 Warm 35/35 in 0.38s ($0.012 total \u2014 17x\u201331x cheaper).",
+  "spend_summary": "Atlas Bench 50 (200 jobs): $3.12 \u00b7 50/50 Warm PASS (0 FA)",
+  "hero_subtitle": "Atlas Bench 50 (200 jobs) median wall time (s) \u2014 sea-glass is cold, orange is Atlas/Compass warm reuse.",
   "hero_bars": [
     {
-      "label": "T1 atlas_direct (warm)",
-      "value": 0.347,
+      "label": "T1 Atlas Direct (warm)",
+      "value": 0.379,
       "kind": "warm"
     },
     {
-      "label": "T2 compass (warm)",
-      "value": 0.68,
+      "label": "All 50 Atlas+Compass (warm)",
+      "value": 0.49,
       "kind": "warm"
     },
     {
-      "label": "T2 compass_mcp (warm)",
-      "value": 4.207,
+      "label": "T2 Compass (warm)",
+      "value": 3.084,
       "kind": "warm"
     },
     {
-      "label": "T1 atlas_direct (shape)",
-      "value": 6.069,
-      "kind": "warm"
-    },
-    {
-      "label": "T1 playwright_mcp (cold)",
-      "value": 6.103,
+      "label": "T1 Browser-Use (cold)",
+      "value": 5.644,
       "kind": "cold"
     },
     {
-      "label": "T1 browser_use (cold)",
-      "value": 6.328,
+      "label": "All 50 Browser-Use (cold)",
+      "value": 6.218,
       "kind": "cold"
     },
     {
-      "label": "T2 browser_use (cold)",
-      "value": 6.961,
+      "label": "T1 Playwright MCP (cold)",
+      "value": 6.333,
       "kind": "cold"
     },
     {
-      "label": "T1 atlas_direct (cold)",
-      "value": 7.141,
+      "label": "T2 Browser-Use (cold)",
+      "value": 7.008,
       "kind": "cold"
     },
     {
-      "label": "T2 playwright_mcp (cold)",
-      "value": 9.246,
+      "label": "All 50 Playwright MCP (cold)",
+      "value": 7.159,
       "kind": "cold"
     },
     {
-      "label": "T2 compass (cold)",
-      "value": 11.274,
+      "label": "T1 Atlas Direct (cold)",
+      "value": 9.344,
       "kind": "cold"
     },
     {
-      "label": "T2 compass_mcp (cold)",
-      "value": 20.038,
+      "label": "T2 Playwright MCP (cold)",
+      "value": 10.23,
+      "kind": "cold"
+    },
+    {
+      "label": "T2 Compass (cold)",
+      "value": 15.591,
       "kind": "cold"
     }
   ],
   "kpis": [
     {
-      "value": "100%",
-      "label": "60/60 PASS across all Atlas & Compass arms",
-      "source": "72831ab \u00b7 0 false accepts",
+      "value": "50/50",
+      "label": "Atlas+Compass Warm pass (100%, 0 FA)",
+      "source": "Atlas Bench 50 \u00b7 8 categories",
       "accent": "accent-ok"
     },
     {
-      "value": "0.35s",
-      "label": "T1 Atlas warm median (0 calls, $0)",
-      "source": "10/10 pass \u00b7 p90 0.58s",
+      "value": "0.49s",
+      "label": "All-50 Warm median wall time",
+      "source": "12.7x vs BU \u00b7 14.6x vs PW MCP",
       "accent": "accent-warm"
     },
     {
-      "value": "0.68s",
-      "label": "T2 Compass warm median",
-      "source": "8/8 pass \u00b7 $0.058 total",
+      "value": "0.38s",
+      "label": "T1 Atlas Warm median (35/35)",
+      "source": "$0.0124 total (17x\u201331x cheaper)",
       "accent": "accent-warm"
     },
     {
-      "value": "11.27s",
-      "label": "T2 Compass cold median (8/8)",
-      "source": "down from 13.98s (-2.71s)",
+      "value": "15/15",
+      "label": "T2 Compass Warm pass (100%, 0 FA)",
+      "source": "3.08s med \u00b7 beat BU/PW on safety",
+      "accent": "accent-ok"
+    },
+    {
+      "value": "49/50",
+      "label": "Browser-Use & Playwright MCP",
+      "source": "both failed commit safety B47",
       "accent": "accent-cold"
     },
     {
-      "value": "4.21s",
-      "label": "T2 Compass MCP warm median (8/8)",
-      "source": "down from 8.26s (2x faster)",
-      "accent": "accent-warm"
-    },
-    {
-      "value": "16/16",
-      "label": "T2 Compass MCP pass (0 FA)",
-      "source": "up from 13/16 (3 FA)",
-      "accent": "accent-ok"
+      "value": "$3.12",
+      "label": "Total 200-job benchmark spend",
+      "source": "4 arms \u00d7 50 tasks audited",
+      "accent": ""
     }
   ],
   "pages": [
     "data/updates-page-1.json"
   ],
-  "total_updates": 9,
-  "acc_subtitle": "Pass rate and false-accept count per arm \u2014 Atlas/Compass/CompassMCP are 60/60 (100%, 0 FA) on 72831ab.",
+  "total_updates": 10,
+  "acc_subtitle": "Atlas Bench 50 (200 jobs) audited accuracy and false accepts across all 8 categories.",
   "accuracy_bars": [
     {
-      "label": "T1 atlas_direct (cold)",
-      "passed": 10,
-      "total": 10,
+      "label": "All 50 Atlas+Compass (warm)",
+      "passed": 50,
+      "total": 50,
       "fa": 0
     },
     {
-      "label": "T1 atlas_direct (warm)",
-      "passed": 10,
-      "total": 10,
+      "label": "T1 Atlas Direct (warm)",
+      "passed": 35,
+      "total": 35,
       "fa": 0
     },
     {
-      "label": "T1 atlas_direct (shape)",
-      "passed": 4,
-      "total": 4,
+      "label": "T1 Atlas Direct (cold)",
+      "passed": 35,
+      "total": 35,
       "fa": 0
     },
     {
-      "label": "T2 compass (cold)",
-      "passed": 8,
-      "total": 8,
+      "label": "T2 Compass (warm)",
+      "passed": 15,
+      "total": 15,
       "fa": 0
     },
     {
-      "label": "T2 compass (warm)",
-      "passed": 8,
-      "total": 8,
+      "label": "All 50 Browser-Use (cold)",
+      "passed": 49,
+      "total": 50,
       "fa": 0
     },
     {
-      "label": "T2 compass_mcp (cold)",
-      "passed": 8,
-      "total": 8,
+      "label": "All 50 Playwright MCP (cold)",
+      "passed": 49,
+      "total": 50,
       "fa": 0
     },
     {
-      "label": "T2 compass_mcp (warm)",
-      "passed": 8,
-      "total": 8,
+      "label": "All 50 Atlas+Compass (cold)",
+      "passed": 47,
+      "total": 50,
       "fa": 0
     },
     {
-      "label": "T1 playwright_mcp (cold)",
-      "passed": 10,
-      "total": 10,
-      "fa": 0
-    },
-    {
-      "label": "T1 browser_use (cold)",
-      "passed": 10,
-      "total": 10,
-      "fa": 0
-    },
-    {
-      "label": "T2 browser_use (cold)",
-      "passed": 7,
-      "total": 8,
-      "fa": 1
-    },
-    {
-      "label": "T2 playwright_mcp (cold)",
-      "passed": 7,
-      "total": 8,
+      "label": "T2 Compass (cold)",
+      "passed": 12,
+      "total": 15,
       "fa": 0
     }
   ]

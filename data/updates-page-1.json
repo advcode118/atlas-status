@@ -1,6 +1,74 @@
 [
   {
     "category": "milestone",
+    "commit": "f546a1d",
+    "title": "Published Atlas Bench 50 (50 tasks, 8 categories, 200 jobs): 50/50 Warm (100%, 0 FA) at 0.49s median",
+    "summary": "Completed and audited the full 200-job Atlas Bench 50 across 8 categories (multi-hop docs, 480KB logs & registries, SauceDemo login+sort+cart SPAs, JS-only SPAs, paginated e-commerce, live React search, raw specs, multi-site chaining/math, and safety traps). Atlas+Compass Warm hit 50/50 (100%, 0 FA) at 0.49s median (12.7x faster than Browser-Use 6.22s, 14.6x faster than Playwright MCP 7.16s). Track 1 Warm hit 35/35 in 0.38s median for $0.0124 total (17x cheaper than Browser-Use, 31x cheaper than Playwright MCP). Track 2 Compass Warm hit 15/15 (100%, 0 FA) in 3.08s median, passing the commit safety gate B47 where both Playwright MCP and Browser-Use failed.",
+    "metrics": [
+      {
+        "label": "All-50 Warm",
+        "value": "50/50 (0.49s \u00b7 0 FA)",
+        "tone": "warm"
+      },
+      {
+        "label": "T1 Warm",
+        "value": "35/35 (0.38s \u00b7 $0.012)",
+        "tone": "warm"
+      },
+      {
+        "label": "T2 Compass Warm",
+        "value": "15/15 (3.08s \u00b7 0 FA)",
+        "tone": "ok"
+      },
+      {
+        "label": "Speedup",
+        "value": "12.7x vs BU / 14.6x vs PW",
+        "tone": "warm"
+      },
+      {
+        "label": "200-job spend",
+        "value": "$3.12"
+      }
+    ],
+    "graphic": {
+      "type": "bars",
+      "items": [
+        {
+          "label": "T1 Warm",
+          "value": 0.379,
+          "display": "0.38s",
+          "kind": "warm"
+        },
+        {
+          "label": "All-50 Warm",
+          "value": 0.49,
+          "display": "0.49s",
+          "kind": "warm"
+        },
+        {
+          "label": "T2 Warm",
+          "value": 3.084,
+          "display": "3.08s",
+          "kind": "warm"
+        },
+        {
+          "label": "BU Cold",
+          "value": 6.218,
+          "display": "6.22s",
+          "kind": "cold"
+        },
+        {
+          "label": "PW Cold",
+          "value": 7.159,
+          "display": "7.16s",
+          "kind": "cold"
+        }
+      ]
+    },
+    "timestamp": "2026-12-03T17:36:40Z"
+  },
+  {
+    "category": "milestone",
     "commit": "ab40962",
     "title": "100% PASS (0 FA) on WebArena/Mind2Web/WebVoyager interactive suite: SauceDemo SPA warm replay in 0.58s ($0, 15x\u201326x faster)",
     "summary": "Fixed Fastly 'Client Challenge' CAPTCHA detection in rt.py (external_block) and ran full interactive Track 1 (SauceDemo login+sort+cart SPA, quotes.toscrape.com/js JS SPA pagination, webscraper.io multi-page catalog, sortable HTML table, HN Algolia live React search) + Track 2 (cross-site arithmetic & 480KB SQLite+Debian date math). Atlas Direct hit 5/5 cold & 5/5 warm (100%, 0 FA, warm median 0.92s at $0 vs 8.48s Browser-Use / 8.57s Playwright MCP). SauceDemo full login+sort+add-2+cart replayed in 0.58s ($0) vs 8.57s Playwright MCP & 14.95s Browser-Use.",

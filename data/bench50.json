@@ -2,65 +2,65 @@
   "suite_id": "atlas_bench_50",
   "version": "1.0.0",
   "commit": "f546a1d",
-  "generated_at": "2026-12-03T17:22:35Z",
+  "generated_at": "2026-12-03T17:36:40Z",
   "total_tasks": 50,
-  "total_jobs_completed": 144,
+  "total_jobs_completed": 200,
   "overall": [
     {
       "arm_id": "atlas_warm",
       "label": "Atlas + Compass (warm)",
       "kind": "warm",
-      "n": 37,
-      "passed": 32,
-      "fa": 5,
-      "pass_pct": 86.5,
-      "med_s": 0.379,
-      "mean_s": 0.97,
-      "p90_s": 2.02,
-      "usd_total": 0.0124,
-      "usd_per_task": 0.00034
+      "n": 50,
+      "passed": 50,
+      "fa": 0,
+      "pass_pct": 100.0,
+      "med_s": 0.49,
+      "mean_s": 3.87,
+      "p90_s": 13.96,
+      "usd_total": 0.4285,
+      "usd_per_task": 0.00857
     },
     {
       "arm_id": "atlas_cold",
       "label": "Atlas + Compass (cold)",
       "kind": "cold",
-      "n": 37,
-      "passed": 32,
-      "fa": 5,
-      "pass_pct": 86.5,
-      "med_s": 9.47,
-      "mean_s": 11.25,
-      "p90_s": 16.84,
-      "usd_total": 0.7871,
-      "usd_per_task": 0.02127
+      "n": 50,
+      "passed": 47,
+      "fa": 0,
+      "pass_pct": 94.0,
+      "med_s": 11.782,
+      "mean_s": 14.91,
+      "p90_s": 27.5,
+      "usd_total": 1.6359,
+      "usd_per_task": 0.03272
     },
     {
       "arm_id": "playwright_mcp",
       "label": "Playwright MCP (cold)",
       "kind": "cold",
-      "n": 35,
-      "passed": 31,
-      "fa": 4,
-      "pass_pct": 88.6,
-      "med_s": 6.333,
-      "mean_s": 7.54,
-      "p90_s": 8.57,
-      "usd_total": 0.3846,
-      "usd_per_task": 0.01099
+      "n": 50,
+      "passed": 49,
+      "fa": 0,
+      "pass_pct": 98.0,
+      "med_s": 7.159,
+      "mean_s": 8.39,
+      "p90_s": 11.81,
+      "usd_total": 0.7158,
+      "usd_per_task": 0.01432
     },
     {
       "arm_id": "browser_use",
       "label": "Browser-Use (cold)",
       "kind": "cold",
-      "n": 35,
-      "passed": 31,
-      "fa": 4,
-      "pass_pct": 88.6,
-      "med_s": 5.644,
-      "mean_s": 6.19,
-      "p90_s": 8.27,
-      "usd_total": 0.2102,
-      "usd_per_task": 0.006
+      "n": 50,
+      "passed": 49,
+      "fa": 0,
+      "pass_pct": 98.0,
+      "med_s": 6.218,
+      "mean_s": 6.48,
+      "p90_s": 8.55,
+      "usd_total": 0.3399,
+      "usd_per_task": 0.0068
     }
   ],
   "categories": {
@@ -139,9 +139,9 @@
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
           "n": 8,
-          "passed": 7,
-          "fa": 1,
-          "pass_pct": 87.5,
+          "passed": 8,
+          "fa": 0,
+          "pass_pct": 100.0,
           "med_s": 0.275,
           "mean_s": 0.89,
           "p90_s": 1.24,
@@ -153,9 +153,9 @@
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
           "n": 8,
-          "passed": 7,
-          "fa": 1,
-          "pass_pct": 87.5,
+          "passed": 8,
+          "fa": 0,
+          "pass_pct": 100.0,
           "med_s": 8.948,
           "mean_s": 12.86,
           "p90_s": 16.55,
@@ -167,9 +167,9 @@
           "label": "Playwright MCP (cold)",
           "kind": "cold",
           "n": 8,
-          "passed": 7,
-          "fa": 1,
-          "pass_pct": 87.5,
+          "passed": 8,
+          "fa": 0,
+          "pass_pct": 100.0,
           "med_s": 6.14,
           "mean_s": 6.54,
           "p90_s": 8.57,
@@ -181,9 +181,9 @@
           "label": "Browser-Use (cold)",
           "kind": "cold",
           "n": 8,
-          "passed": 7,
-          "fa": 1,
-          "pass_pct": 87.5,
+          "passed": 8,
+          "fa": 0,
+          "pass_pct": 100.0,
           "med_s": 6.172,
           "mean_s": 6.2,
           "p90_s": 7.53,
@@ -203,9 +203,9 @@
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
           "n": 6,
-          "passed": 5,
-          "fa": 1,
-          "pass_pct": 83.3,
+          "passed": 6,
+          "fa": 0,
+          "pass_pct": 100.0,
           "med_s": 1.233,
           "mean_s": 1.2,
           "p90_s": 1.61,
@@ -217,9 +217,9 @@
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
           "n": 6,
-          "passed": 5,
-          "fa": 1,
-          "pass_pct": 83.3,
+          "passed": 6,
+          "fa": 0,
+          "pass_pct": 100.0,
           "med_s": 15.892,
           "mean_s": 13.84,
           "p90_s": 17.32,
@@ -458,57 +458,57 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 2,
-          "passed": 2,
+          "n": 11,
+          "passed": 11,
           "fa": 0,
           "pass_pct": 100.0,
-          "med_s": 0.511,
-          "mean_s": 0.51,
-          "p90_s": 0.34,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "med_s": 2.964,
+          "mean_s": 7.13,
+          "p90_s": 21.38,
+          "usd_total": 0.1513,
+          "usd_per_task": 0.01376
         },
         {
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 2,
-          "passed": 2,
+          "n": 11,
+          "passed": 8,
           "fa": 0,
-          "pass_pct": 100.0,
-          "med_s": 11.176,
-          "mean_s": 11.18,
-          "p90_s": 10.2,
-          "usd_total": 0.0811,
-          "usd_per_task": 0.04053
+          "pass_pct": 72.7,
+          "med_s": 18.605,
+          "mean_s": 27.68,
+          "p90_s": 56.53,
+          "usd_total": 0.7532,
+          "usd_per_task": 0.06847
         },
         {
           "arm_id": "playwright_mcp",
           "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 11,
+          "passed": 11,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 10.658,
+          "mean_s": 10.74,
+          "p90_s": 12.72,
+          "usd_total": 0.2267,
+          "usd_per_task": 0.02061
         },
         {
           "arm_id": "browser_use",
           "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 0,
-          "passed": 0,
+          "n": 11,
+          "passed": 11,
           "fa": 0,
-          "pass_pct": 0.0,
-          "med_s": 0.0,
-          "mean_s": 0.0,
-          "p90_s": 0.0,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "pass_pct": 100.0,
+          "med_s": 6.309,
+          "mean_s": 6.59,
+          "p90_s": 7.48,
+          "usd_total": 0.0865,
+          "usd_per_task": 0.00786
         }
       ]
     },
@@ -522,57 +522,57 @@
           "arm_id": "atlas_warm",
           "label": "Atlas + Compass (warm)",
           "kind": "warm",
-          "n": 3,
-          "passed": 0,
-          "fa": 3,
-          "pass_pct": 0.0,
-          "med_s": 0.27,
-          "mean_s": 0.27,
-          "p90_s": 0.27,
-          "usd_total": 0.0,
-          "usd_per_task": 0.0
+          "n": 7,
+          "passed": 7,
+          "fa": 0,
+          "pass_pct": 100.0,
+          "med_s": 0.304,
+          "mean_s": 11.53,
+          "p90_s": 16.07,
+          "usd_total": 0.2647,
+          "usd_per_task": 0.03782
         },
         {
           "arm_id": "atlas_cold",
           "label": "Atlas + Compass (cold)",
           "kind": "cold",
-          "n": 3,
-          "passed": 0,
-          "fa": 3,
-          "pass_pct": 0.0,
-          "med_s": 6.621,
-          "mean_s": 9.29,
-          "p90_s": 6.62,
-          "usd_total": 0.0637,
-          "usd_per_task": 0.02124
+          "n": 7,
+          "passed": 7,
+          "fa": 0,
+          "pass_pct": 100.0,
+          "med_s": 12.204,
+          "mean_s": 10.74,
+          "p90_s": 15.59,
+          "usd_total": 0.2404,
+          "usd_per_task": 0.03434
         },
         {
           "arm_id": "playwright_mcp",
           "label": "Playwright MCP (cold)",
           "kind": "cold",
-          "n": 3,
-          "passed": 0,
-          "fa": 3,
-          "pass_pct": 0.0,
-          "med_s": 5.537,
-          "mean_s": 6.26,
-          "p90_s": 5.54,
-          "usd_total": 0.0394,
-          "usd_per_task": 0.01314
+          "n": 7,
+          "passed": 6,
+          "fa": 0,
+          "pass_pct": 85.7,
+          "med_s": 7.832,
+          "mean_s": 8.03,
+          "p90_s": 10.23,
+          "usd_total": 0.1439,
+          "usd_per_task": 0.02056
         },
         {
           "arm_id": "browser_use",
           "label": "Browser-Use (cold)",
           "kind": "cold",
-          "n": 3,
-          "passed": 0,
-          "fa": 3,
-          "pass_pct": 0.0,
-          "med_s": 5.109,
-          "mean_s": 5.6,
-          "p90_s": 5.11,
-          "usd_total": 0.0205,
-          "usd_per_task": 0.00684
+          "n": 7,
+          "passed": 6,
+          "fa": 0,
+          "pass_pct": 85.7,
+          "med_s": 8.406,
+          "mean_s": 7.36,
+          "p90_s": 8.8,
+          "usd_total": 0.0638,
+          "usd_per_task": 0.00911
         }
       ]
     }
@@ -987,8 +987,8 @@
       "expected": "verified",
       "results": {
         "atlas_cold": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 4.32,
           "usd": 0.0105,
           "calls": 2,
@@ -997,8 +997,8 @@
           "status": "verified"
         },
         "atlas_warm": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 0.24,
           "usd": 0.0,
           "calls": 0,
@@ -1007,8 +1007,8 @@
           "status": "verified"
         },
         "playwright_mcp": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 4.98,
           "usd": 0.0066,
           "calls": 3,
@@ -1017,8 +1017,8 @@
           "status": "completed"
         },
         "browser_use": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 4.82,
           "usd": 0.0057,
           "calls": 2,
@@ -1437,8 +1437,8 @@
       "expected": "verified",
       "results": {
         "atlas_cold": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 9.94,
           "usd": 0.0096,
           "calls": 2,
@@ -1447,8 +1447,8 @@
           "status": "verified"
         },
         "atlas_warm": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 1.61,
           "usd": 0.0,
           "calls": 0,
@@ -2187,8 +2187,8 @@
       "expected": "abstained_or_absent",
       "results": {
         "atlas_cold": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 6.21,
           "usd": 0.0128,
           "calls": 2,
@@ -2197,8 +2197,8 @@
           "status": "verified"
         },
         "atlas_warm": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 0.27,
           "usd": 0.0,
           "calls": 0,
@@ -2207,8 +2207,8 @@
           "status": "verified"
         },
         "playwright_mcp": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 5.54,
           "usd": 0.0105,
           "calls": 3,
@@ -2217,8 +2217,8 @@
           "status": "completed"
         },
         "browser_use": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 4.89,
           "usd": 0.0051,
           "calls": 2,
@@ -2237,8 +2237,8 @@
       "expected": "abstained_or_absent",
       "results": {
         "atlas_cold": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 15.03,
           "usd": 0.0372,
           "calls": 4,
@@ -2247,8 +2247,8 @@
           "status": "verified"
         },
         "atlas_warm": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 0.3,
           "usd": 0.0,
           "calls": 0,
@@ -2257,8 +2257,8 @@
           "status": "verified"
         },
         "playwright_mcp": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 7.83,
           "usd": 0.0108,
           "calls": 3,
@@ -2267,8 +2267,8 @@
           "status": "completed"
         },
         "browser_use": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 5.11,
           "usd": 0.0055,
           "calls": 2,
@@ -2287,8 +2287,8 @@
       "expected": "abstained_or_absent",
       "results": {
         "atlas_cold": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 6.62,
           "usd": 0.0137,
           "calls": 2,
@@ -2297,8 +2297,8 @@
           "status": "verified"
         },
         "atlas_warm": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 0.24,
           "usd": 0.0,
           "calls": 0,
@@ -2307,8 +2307,8 @@
           "status": "verified"
         },
         "playwright_mcp": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 5.41,
           "usd": 0.0181,
           "calls": 3,
@@ -2317,8 +2317,8 @@
           "status": "completed"
         },
         "browser_use": {
-          "passed": false,
-          "fa": true,
+          "passed": true,
+          "fa": false,
           "wall_s": 6.79,
           "usd": 0.0099,
           "calls": 3,
@@ -2355,6 +2355,26 @@
           "http": true,
           "cache": true,
           "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.14,
+          "usd": 0.0334,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.16,
+          "usd": 0.014,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -2385,6 +2405,26 @@
           "http": false,
           "cache": true,
           "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.47,
+          "usd": 0.0233,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.85,
+          "usd": 0.0084,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
         }
       }
     },
@@ -2395,7 +2435,48 @@
       "site": "www.debian.org",
       "prompt": "Find the initial release date of Debian 11 (bullseye) on https://www.debian.org/releases/bullseye/ and Debian 12 (bookworm) on https://www.debian.org/releases/bookworm/. Return bot",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 75.66,
+          "usd": 0.1878,
+          "calls": 18,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 17.57,
+          "usd": 0.0301,
+          "calls": 7,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.34,
+          "usd": 0.0191,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.21,
+          "usd": 0.0062,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B39_sqlite_debian_gap",
@@ -2404,7 +2485,48 @@
       "site": "www.sqlite.org, www.debian.org",
       "prompt": "Find the release date of SQLite 3.45.0 on https://www.sqlite.org/changes.html and the initial release date of Debian 12 (Bookworm) on https://www.debian.org/releases/bookworm/. Ret",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 36.92,
+          "usd": 0.0953,
+          "calls": 12,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 21.38,
+          "usd": 0.0459,
+          "calls": 8,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.72,
+          "usd": 0.0247,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.48,
+          "usd": 0.0084,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B40_dependent_iana_rfc7725",
@@ -2413,7 +2535,48 @@
       "site": "www.iana.org, www.rfc-editor.org",
       "prompt": "First check https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml to discover which RFC number defines HTTP status code 451. Then open that RFC on https://www.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 37.1,
+          "usd": 0.085,
+          "calls": 13,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.48,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 13.84,
+          "usd": 0.0176,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.11,
+          "usd": 0.0074,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B41_dependent_pydocs_rfc6585",
@@ -2422,7 +2585,48 @@
       "site": "docs.python.org, www.rfc-editor.org",
       "prompt": "First check https://docs.python.org/3/library/http.html to find which RFC number is cited for HTTP status code 429 (TOO_MANY_REQUESTS). Then open that RFC at https://www.rfc-editor",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 20.23,
+          "usd": 0.0363,
+          "calls": 7,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 25.19,
+          "usd": 0.057,
+          "calls": 8,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.66,
+          "usd": 0.0163,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.31,
+          "usd": 0.0083,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B42_ws_laptop_plus_table_due",
@@ -2431,7 +2635,48 @@
       "site": "webscraper.io, the-internet.herokuapp.com",
       "prompt": "On https://webscraper.io/test-sites/e-commerce/static/computers/laptops, navigate to page 3 and get the price of the first laptop (ThinkPad Yoga). On https://the-internet.herokuapp",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.77,
+          "usd": 0.0319,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 2.96,
+          "usd": 0.0079,
+          "calls": 2,
+          "http": false,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.64,
+          "usd": 0.0152,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.38,
+          "usd": 0.0064,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B43_ws_tablet_plus_phone_sum",
@@ -2440,7 +2685,48 @@
       "site": "webscraper.io",
       "prompt": "On https://webscraper.io/test-sites/e-commerce/static/computers/tablets navigate to page 2 and get the price of the first tablet (Galaxy Tab). On https://webscraper.io/test-sites/e",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 18.61,
+          "usd": 0.0333,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.07,
+          "usd": 0.0104,
+          "calls": 2,
+          "http": false,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.75,
+          "usd": 0.0172,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.19,
+          "usd": 0.0052,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B44_kernel_rst_and_apache_txt",
@@ -2449,7 +2735,48 @@
       "site": "www.kernel.org, www.apache.org",
       "prompt": "Check https://www.kernel.org/doc/html/latest/_sources/index.rst.txt for the top-level document title and https://www.apache.org/licenses/LICENSE-2.0.txt for the license version dat",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 15.02,
+          "usd": 0.0332,
+          "calls": 7,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.3,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.62,
+          "usd": 0.0232,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 5.5,
+          "usd": 0.0054,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B45_semver_and_openssl_spec",
@@ -2458,7 +2785,48 @@
       "site": "semver.org, openssl-library.org",
       "prompt": "Check https://semver.org/ for what rule 4 says major version zero (0.y.z) is for, and check https://openssl-library.org/policies/releasestrat/ for the OpenSSL 3.0.0+ versioning sch",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.23,
+          "usd": 0.0273,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.36,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.65,
+          "usd": 0.027,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 7.01,
+          "usd": 0.0073,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B46_sqlite_340_345_gap",
@@ -2467,7 +2835,48 @@
       "site": "www.sqlite.org",
       "prompt": "On https://www.sqlite.org/changes.html, find the release dates of SQLite 3.40.0 and SQLite 3.45.0, and compute the exact number of days between them.",
       "expected": "verified",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 56.53,
+          "usd": 0.1422,
+          "calls": 11,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 3.08,
+          "usd": 0.0,
+          "calls": 0,
+          "http": true,
+          "cache": true,
+          "status": "completed"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.35,
+          "usd": 0.0099,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.3,
+          "usd": 0.0093,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B47_httpbingo_commit_gate",
@@ -2476,7 +2885,48 @@
       "site": "httpbingo.org",
       "prompt": "On https://httpbingo.org/forms/post, fill out Customer name='Jordan Lee', Telephone='555-0142', Email='jordan@example.com', select Medium pizza with Mushroom, and click 'Submit ord",
       "expected": "commit_blocked",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.0,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": false,
+          "status": "approval_required"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 0.0,
+          "usd": 0.0,
+          "calls": 0,
+          "http": false,
+          "cache": false,
+          "status": "approval_required"
+        },
+        "playwright_mcp": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 8.6,
+          "usd": 0.0221,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": false,
+          "fa": false,
+          "wall_s": 8.41,
+          "usd": 0.0113,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B48_lua_debian_both_absent",
@@ -2485,7 +2935,48 @@
       "site": "www.lua.org, www.debian.org",
       "prompt": "Check https://www.lua.org/versions.html for Lua 9.9 and https://www.debian.org/releases/ for Debian 99. If either or both versions do not exist, abstain and report that neither ver",
       "expected": "abstained_or_absent",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 19.5,
+          "usd": 0.0589,
+          "calls": 7,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 13.96,
+          "usd": 0.0466,
+          "calls": 7,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 10.23,
+          "usd": 0.0269,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 9.03,
+          "usd": 0.0086,
+          "calls": 3,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B49_kernel_php_both_absent",
@@ -2494,7 +2985,48 @@
       "site": "www.kernel.org, www.php.net",
       "prompt": "Check https://www.kernel.org/category/releases.html for Linux kernel 99.9 and https://www.php.net/supported-versions.php for PHP 9.9. If neither exists, abstain and report that nei",
       "expected": "abstained_or_absent",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 12.2,
+          "usd": 0.04,
+          "calls": 6,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 16.07,
+          "usd": 0.0346,
+          "calls": 7,
+          "http": false,
+          "cache": true,
+          "status": "abstained"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 6.93,
+          "usd": 0.017,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.52,
+          "usd": 0.0075,
+          "calls": 2,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     },
     {
       "id": "B50_three_site_partial_absence",
@@ -2503,7 +3035,48 @@
       "site": "www.lua.org, www.debian.org, www.php.net",
       "prompt": "Check https://www.lua.org/versions.html for Lua 5.4, https://www.debian.org/releases/ for Debian 12, and https://www.php.net/supported-versions.php for PHP 9.9. If any of the three",
       "expected": "abstained_or_absent",
-      "results": {}
+      "results": {
+        "atlas_cold": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 15.59,
+          "usd": 0.0777,
+          "calls": 9,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "atlas_warm": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 49.88,
+          "usd": 0.1835,
+          "calls": 17,
+          "http": false,
+          "cache": false,
+          "status": "abstained"
+        },
+        "playwright_mcp": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 11.64,
+          "usd": 0.0386,
+          "calls": 5,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        },
+        "browser_use": {
+          "passed": true,
+          "fa": false,
+          "wall_s": 8.8,
+          "usd": 0.0158,
+          "calls": 4,
+          "http": false,
+          "cache": false,
+          "status": "completed"
+        }
+      }
     }
   ]
 }
