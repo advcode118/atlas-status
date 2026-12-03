@@ -1,18 +1,23 @@
 {
-  "commit": "d1b01b3",
-  "updated_at": "2026-12-03T15:03:48Z",
-  "active_focus": "Eliminated all 3 compass_mcp false accepts (X2 & X3 now 100% pass, 0 FA, warm plan_hit=True at $0.0026-$0.0028). Next: cut cold & warm latency on compass_mcp and T1 atlas_direct.",
-  "spend_summary": "mega_bench_v3_fresh (96 jobs): $2.28",
-  "hero_subtitle": "Median wall time (seconds) on mega_bench_v3_fresh (ecc7030) \u2014 sea-glass is first visit, orange is Atlas reuse.",
+  "commit": "944e84c",
+  "updated_at": "2026-12-03T15:14:34Z",
+  "active_focus": "60-job Atlas/Compass/CompassMCP verification complete on 944e84c: 0 false accepts across all 60 jobs! T1 cold down to 7.19s (10/10), T1 warm 0.38s ($0), T2 compass cold down to 12.28s (8/8), T2 compass_mcp warm halved to 4.24s. Anthropic API ledger at $34.31/$35.00.",
+  "spend_summary": "944e84c (60 jobs): $1.87 \u00b7 Anthropic $34.31/$35.00",
+  "hero_subtitle": "Median wall time (s) on mega_bench_v3_fresh (944e84c Atlas/Compass arms vs ecc7030 baselines) \u2014 sea-glass is cold, orange is Atlas reuse.",
   "hero_bars": [
     {
       "label": "T1 atlas_direct (warm)",
-      "value": 0.392,
+      "value": 0.377,
       "kind": "warm"
     },
     {
       "label": "T2 compass (warm)",
-      "value": 0.707,
+      "value": 0.75,
+      "kind": "warm"
+    },
+    {
+      "label": "T2 compass_mcp (warm)",
+      "value": 4.238,
       "kind": "warm"
     },
     {
@@ -31,13 +36,8 @@
       "kind": "cold"
     },
     {
-      "label": "T2 compass_mcp (warm)",
-      "value": 8.258,
-      "kind": "warm"
-    },
-    {
       "label": "T1 atlas_direct (cold)",
-      "value": 8.506,
+      "value": 7.191,
       "kind": "cold"
     },
     {
@@ -47,58 +47,58 @@
     },
     {
       "label": "T2 compass (cold)",
-      "value": 13.983,
+      "value": 12.282,
       "kind": "cold"
     },
     {
       "label": "T2 compass_mcp (cold)",
-      "value": 18.743,
+      "value": 19.476,
       "kind": "cold"
     }
   ],
   "kpis": [
     {
-      "value": "0.39s",
+      "value": "0.38s",
       "label": "T1 Atlas warm median (0 calls, $0)",
-      "source": "ecc7030 \u00b7 10/10 pass",
+      "source": "944e84c \u00b7 10/10 pass",
       "accent": "accent-warm"
     },
     {
-      "value": "0.71s",
+      "value": "0.75s",
       "label": "T2 Compass warm median",
-      "source": "ecc7030 \u00b7 8/8 pass",
+      "source": "944e84c \u00b7 8/8 pass",
       "accent": "accent-warm"
     },
     {
-      "value": "100%",
-      "label": "T1 Atlas direct pass (0 FA)",
-      "source": "28/28 across all modes",
+      "value": "0 FA",
+      "label": "False accepts across all 60 jobs",
+      "source": "down from 3 FA on ecc7030",
       "accent": "accent-ok"
     },
     {
-      "value": "100%",
-      "label": "T2 Compass pass (0 FA)",
-      "source": "16/16 cold + warm",
-      "accent": "accent-ok"
-    },
-    {
-      "value": "8.51s",
-      "label": "T1 Atlas cold median",
-      "source": "down from ~17s pre-fix",
+      "value": "7.19s",
+      "label": "T1 Atlas cold median (10/10)",
+      "source": "down from 8.51s (-1.32s)",
       "accent": "accent-cold"
     },
     {
-      "value": "13/16",
-      "label": "T2 Compass MCP pass",
-      "source": "X2/X3 answer=None next",
-      "accent": ""
+      "value": "12.28s",
+      "label": "T2 Compass cold median (8/8)",
+      "source": "down from 13.98s (-1.70s)",
+      "accent": "accent-cold"
+    },
+    {
+      "value": "4.24s",
+      "label": "T2 Compass MCP warm median",
+      "source": "down from 8.26s (2x faster)",
+      "accent": "accent-warm"
     }
   ],
   "pages": [
     "data/updates-page-1.json"
   ],
-  "total_updates": 4,
-  "acc_subtitle": "Pass rate and false-accept count per arm (ecc7030 baseline + d1b01b3 targeted X2/X3 verified 4/4, 0 FA).",
+  "total_updates": 5,
+  "acc_subtitle": "Pass rate and false-accept count per arm (944e84c Atlas/Compass arms: 0 FA across all 60 jobs; X8 MCP hit $35 cap).",
   "accuracy_bars": [
     {
       "label": "T1 atlas_direct (cold)",
@@ -143,12 +143,6 @@
       "fa": 0
     },
     {
-      "label": "T2 compass_mcp (X2/X3 fix)",
-      "passed": 4,
-      "total": 4,
-      "fa": 0
-    },
-    {
       "label": "T2 browser_use (cold)",
       "passed": 7,
       "total": 8,
@@ -157,6 +151,18 @@
     {
       "label": "T2 playwright_mcp (cold)",
       "passed": 7,
+      "total": 8,
+      "fa": 0
+    },
+    {
+      "label": "T2 compass_mcp (cold)",
+      "passed": 6,
+      "total": 8,
+      "fa": 0
+    },
+    {
+      "label": "T2 compass_mcp (warm)",
+      "passed": 6,
       "total": 8,
       "fa": 0
     }

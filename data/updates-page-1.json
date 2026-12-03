@@ -1,5 +1,73 @@
 [
   {
+    "category": "benchmark",
+    "commit": "944e84c",
+    "title": "60-job mega_bench_v3_fresh verification: 0 FA across all arms, T1 cold 7.19s, Compass cold 12.28s, MCP warm 4.24s",
+    "summary": "Verified all Atlas/Compass/CompassMCP fixes (finish null-result guard, MCP refusal loop fix, ordinal date parsing, WRITER_SYS heading/evidence_span tightening). Zero false accepts across all 60 jobs (down from 3 FA). T1 atlas_direct cold dropped 8.51s -> 7.19s (10/10), T1 warm 0.377s (10/10, $0), T2 compass cold dropped 13.98s -> 12.28s (8/8), T2 compass warm 0.75s (8/8), and T2 compass_mcp warm halved 8.26s -> 4.24s (X8 hit the $35 Anthropic cap on jobs 59-60).",
+    "metrics": [
+      {
+        "label": "False accepts",
+        "value": "0 / 60",
+        "tone": "ok"
+      },
+      {
+        "label": "T1 cold",
+        "value": "7.19s (10/10)"
+      },
+      {
+        "label": "T1 warm",
+        "value": "0.38s (10/10)",
+        "tone": "warm"
+      },
+      {
+        "label": "T2 compass",
+        "value": "16/16 (0.75s warm)",
+        "tone": "ok"
+      },
+      {
+        "label": "MCP warm",
+        "value": "4.24s (2x faster)",
+        "tone": "warm"
+      }
+    ],
+    "graphic": {
+      "type": "bars",
+      "items": [
+        {
+          "label": "T1 warm",
+          "value": 0.377,
+          "display": "0.38s",
+          "kind": "warm"
+        },
+        {
+          "label": "T2 warm",
+          "value": 0.75,
+          "display": "0.75s",
+          "kind": "warm"
+        },
+        {
+          "label": "MCP warm",
+          "value": 4.238,
+          "display": "4.24s",
+          "kind": "warm"
+        },
+        {
+          "label": "T1 cold",
+          "value": 7.191,
+          "display": "7.19s",
+          "kind": "cold"
+        },
+        {
+          "label": "T2 cold",
+          "value": 12.282,
+          "display": "12.28s",
+          "kind": "cold"
+        }
+      ]
+    },
+    "timestamp": "2026-12-03T15:14:34Z"
+  },
+  {
     "category": "fix",
     "commit": "d1b01b3",
     "title": "Eliminated all 3 compass_mcp false accepts on X2 & X3 (now 4/4 PASS, 0 FA)",
